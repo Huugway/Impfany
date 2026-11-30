@@ -72,7 +72,7 @@ Die Zeilennummern sind dieselben wie in Schritt 1.
 - Gelten immer dieselben Regeln? Sind sie verständlich? 
   - Teilweise. E am Herz heilt immer voll, kostenlos und beliebig oft, E funktioniert wie im Shop. Dass hier alles gratis ist, im Shop aber nicht, und dass Rausgehen das Level startet, wird nicht erklärt.
 - Sind die Folgen vorhersehbar? 
-  - Beim Heilen: Das Herz macht klar, was passiert, und die Herzanzeige bestätigt es. Beim Rausgehen: Beim ersten Mal weiß man nicht, dass der Shop danach zu ist.
+  - **Voll** beim Heilen: Das Herz macht klar, was passiert, und die Herzanzeige bestätigt es. **Gar nicht** beim Rausgehen: Beim ersten Mal weiß man nicht, dass der Shop danach zu ist.
 
 ---
 
