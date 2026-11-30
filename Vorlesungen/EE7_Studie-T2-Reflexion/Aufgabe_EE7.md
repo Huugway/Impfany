@@ -2,7 +2,7 @@
 
 **Quelle:** aktualisierte Folie, nur als Screenshot vorhanden: [Aufgabe_EE7.png](Aufgabe_EE7.png). Das zugehörige PDF fehlt, siehe README.
 Ältere Fassung: `EE_WS26_03_Game User Data Analysis.pdf`, Folie 25 → [Aufgabe_EE7_alte-Version.png](Aufgabe_EE7_alte-Version.png)
-**Status:** 🟡 in Arbeit. T2-Daten sind erhoben und exportiert (siehe [T2-Daten](#t2-daten-export-30112026)). Offen: Umgang mit DE03 klären, Auswertung, Diskussion, Reflexion.
+**Status:** 🟡 in Arbeit. T2-Daten sind erhoben und exportiert (siehe [T2-Daten](#t2-daten-export-30112026)). Offen: Auswertung, Diskussion, Reflexion.
 
 > Im ursprünglichen Zeitplan (00_Organisation, Folie 10) gab es noch **EE8 „Plan Experiment T2“**. Die neue EE7-Folie fasst EE7 + EE8 zusammen: T2 planen, durchführen, auswerten, reflektieren.
 
@@ -19,7 +19,7 @@
 - [x] Build A (Stand T1) liegt dem Prof bereits vor (an ihn geschickt) → Abgabe „Type A before improvement“
 - [ ] Build B (nach EE4–6) festhalten → Abgabe „Type B after improvement“
 - [ ] Gleiche Aufgabe, Dauer, Instruktion, PXI-Items und Kodierung wie T1 verwenden. PXI-Items und Kodierung sind in SoSci identisch, Aufgabe, Dauer (10 Min.) und Instruktion beim Testen aus `EE2-Studiendesign.docx` übernehmen.
-- [ ] Neue Erstspielende rekrutieren: laut DE03 bisher nur 3 von 8
+- [x] Testpersonen für T2: 8 Fälle, davon laut DE03 3 Erstspielende. Alle 8 werden ausgewertet, siehe [T2-Daten](#t2-daten-export-30112026)
 - [x] SoSci-Fragebogen für T2 angelegt (27.11.2026), siehe unten
 - [ ] Auswertung T2 + Vergleich T1/T2 (Boxplots nebeneinander)
 
@@ -32,7 +32,7 @@ Beide Erhebungen laufen im selben Projekt `impfany-ee2`. Im Export trennt die Sp
 | `base01` | T2 – Prototyp B (nach EE4–6) | https://www.soscisurvey.de/impfany-ee2/?q=base01 |
 
 - `base01` ist eine Kopie von `base`, die Merlin angelegt hat. PXI (PX01–30, zufällige Reihenfolge), Enjoyment (PX31–33), DE01, DE02 und die Texte sind **unverändert**. Damit sind die Daten direkt mit T1 vergleichbar.
-- Neu nur in T2: **DE03 „Impfany vorher gespielt?“** (nein/ja, Pflicht) auf Seite 1. T2 testet andere Personen als T1 (between-subjects), also braucht es neue Erstspielende. Fälle mit „ja“ werden nicht ausgewertet.
+- Neu nur in T2: **DE03 „Impfany vorher gespielt?“** (nein/ja, Pflicht) auf Seite 1. Die Frage erfasst die Vorerfahrung. Alle Fälle werden ausgewertet, zusätzlich getrennt nach der Antwort.
 - Bewusst **keine** Frage nach der Testleitung, damit die Umfrage anonym bleibt. Den Nachweis „jede Person ≥ 2 Tests“ führt das Team außerhalb von SoSci, z. B. mit einer Strichliste pro Person ohne Teilnehmerdaten.
 - [ ] Vor dem Start einen Probelauf über den Link `?q=base01` machen und den Testfall danach unter „Erhobene Daten“ löschen.
 - [ ] Optional: In den Einstellungen von `base01` die Option „Vollständigen Interview-Link in der Adresszeile anzeigen“ abschalten, wenn mehrere Personen am selben Laptop antworten.
@@ -47,12 +47,18 @@ Datei: [Rohdaten/data_impfany-ee2_2026-11-30_13-14.csv](Rohdaten/data_impfany-ee
 
 - Kodierung wie in T1: PX-Codes 1 bis 7, minus 4 ergibt −3 bis +3. Subskalen wie in der [EE3-Auswertung](../EE3_Auswertung-T1/Aufgabe_EE3.md).
 - DE03: `1` = heute zum ersten Mal, `2` = schon einmal gespielt.
-- **Achtung:** In T2 sind nur 3 Fälle Erstspielende (`CASE` 45, 48, 49). 5 Fälle haben „schon einmal“ angegeben (`CASE` 43, 47, 50, 52, 53). Nach dem Plan oben werden diese nicht ausgewertet, damit wäre n = 3.
-- [ ] Vor der Auswertung im Team entscheiden: weitere Erstspielende erheben, oder alle 8 auswerten und die Abweichung samt möglichem Übungseffekt offenlegen.
+- In T2 sind 3 Fälle Erstspielende (`CASE` 45, 48, 49), 5 Fälle haben „schon einmal“ angegeben (`CASE` 43, 47, 50, 52, 53).
+
+### Auswertungsregel (geändert am 30.11.2026)
+Ursprünglich sollten Fälle mit DE03 = „schon einmal“ ausgeschlossen werden. Die Regel wurde nach der Erhebung, aber vor der Auswertung der PXI-Werte geändert. Die Folien verlangen diesen Ausschluss nicht, und mit n = 3 wäre der Vergleich kaum aussagekräftig.
+
+- Hauptauswertung mit allen 8 abgeschlossenen T2-Fällen.
+- Zusätzlich beschreibend getrennt: Erstspielende (n = 3) und Wiederholte (n = 5).
+- In Präsentation und Diskussion als Einschränkung nennen (siehe [Messbarkeit und Grenzen](#messbarkeit-und-grenzen-für-die-diskussion)).
 
 ## Hypothesen T2 (Vorschlag auf Basis der Commits, im Team bestätigen)
 
-**Design:** Prototyp A (T1, n = 10) gegen Prototyp B (T2). Verschiedene Erstspielende pro Studie, also unabhängige Stichproben (between-subjects). Gleiche Aufgabe (10 Min. Arena), gleiche PXI-Items, gleiche Kodierung (−3 bis +3). Die Hypothesen werden **vor** den T2-Tests festgelegt.
+**Design:** Prototyp A (T1, n = 10, laut Studiendesign Erstspielende) gegen Prototyp B (T2, n = 8, davon 3 Erstspielende). Geplant war ein Between-Design mit verschiedenen Erstspielenden, durch die Wiederholten ist es nicht mehr sauber getrennt. Gleiche Aufgabe (10 Min. Arena), gleiche PXI-Items, gleiche Kodierung (−3 bis +3). Die Hypothesen werden **vor** den T2-Tests festgelegt.
 
 ### Was sich zwischen A und B geändert hat (Commits ab 24.11.2026)
 | Bereich | Änderungen | Commits |
@@ -76,8 +82,9 @@ Datei: [Rohdaten/data_impfany-ee2_2026-11-30_13-14.csv](Rohdaten/data_impfany-ee
 - **Audiovisual Appeal** (A: 1,53) und **Enjoyment** (A: 1,07): Beide liegen schon hoch, ein Deckeneffekt ist wahrscheinlich.
 
 ### Messbarkeit und Grenzen (für die Diskussion)
-- Pro Gruppe etwa 10 Personen. Die Auswertung bleibt wie in EE3 **deskriptiv**: M, Median, SD und Boxplots A/B nebeneinander. Optional einseitiger Mann-Whitney-U-Test für H1–H3, der kleine Stichproben und ordinale Daten verträgt. Bei drei Tests auf Mehrfachtestung hinweisen.
+- T1 n = 10, T2 n = 8. Die Auswertung bleibt wie in EE3 **deskriptiv**: M, Median, SD und Boxplots A/B nebeneinander. Optional einseitiger Mann-Whitney-U-Test für H1–H3, der kleine Stichproben und ordinale Daten verträgt. Er setzt unabhängige Gruppen voraus. Haben T2-Personen schon bei T1 teilgenommen, ist das verletzt, dann nur deskriptiv berichten oder den Test klar als eingeschränkt kennzeichnen. Bei drei Tests auf Mehrfachtestung hinweisen.
 - B ändert viele Dinge gleichzeitig. Ein Unterschied lässt sich darum nur der Summe der Änderungen zuschreiben, nicht einem einzelnen Feature.
+- Vorerfahrung: 5 von 8 T2-Personen kannten Impfany schon. Übung kann die Werte in B erhöhen, vor allem *Ease of Control* (H2) und *Mastery*, unabhängig von den Änderungen. Ob sie bei T1 dabei waren, geht aus den Daten nicht hervor. Wegen der anonymen Erhebung lassen sich T1- und T2-Antworten nicht paaren.
 - Unterschiedliche Stichproben: Altersgruppe und Actionspiel-Erfahrung (DE01/DE02) zwischen T1 und T2 vergleichen. In T1 spielten 8 von 10 Personen mindestens wöchentlich Actionspiele.
 - B ist inhaltlich größer (Shop, Heilraum). In 10 Minuten sehen Testpersonen davon unterschiedlich viel. Notieren, welches Level erreicht wurde (nur auf Papier, nicht in SoSci).
 
