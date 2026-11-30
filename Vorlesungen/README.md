@@ -9,7 +9,7 @@ Pro Aufgabe EE1–EE7 gibt es einen Ordner mit Vorlesungs-PDF, Screenshot der Au
 
 | Aufgabe | Thema | Status | Checkliste |
 |---|---|---|---|
-| EE1 | Beobachtung, 3 offene Fragen, Usability-/UX-Hypothese | 🟡 Fragen + UX-Hypothese offen | [Aufgabe_EE1.md](EE1_Beobachtung-Offene-Fragen/Aufgabe_EE1.md) |
+| EE1 | Beobachtung, 3 offene Fragen, Usability-/UX-Hypothese | 🟢 erledigt | [Aufgabe_EE1.md](EE1_Beobachtung-Offene-Fragen/Aufgabe_EE1.md) |
 | EE2 | Studie T1 planen + durchführen (PXI, SoSci) | 🟡 fast fertig | [Aufgabe_EE2.md](EE2_Studie-T1-planen/Aufgabe_EE2.md) |
 | EE3 | Auswertung T1 (Statistik, Boxplots) | 🟢 erledigt | [Aufgabe_EE3.md](EE3_Auswertung-T1/Aufgabe_EE3.md) |
 | EE4 | Interface: Gulfs, Shneiderman, Gestalt, mentale Modelle | 🔴 offen | [Aufgabe_EE4.md](EE4_Interface-Analyse/Aufgabe_EE4.md) |

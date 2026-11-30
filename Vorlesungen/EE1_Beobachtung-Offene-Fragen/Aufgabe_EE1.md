@@ -1,7 +1,7 @@
 # EE1 – Create Open Questions concerning your Game
 
 **Quelle:** `EE_WS26_01_IntroGameUserResearch.pdf`, Folie 35 (wiederholt in EE_WS26_02, Folie 3) · Screenshot: [Aufgabe_EE1.png](Aufgabe_EE1.png)
-**Status:** 🟡 in Arbeit. Beobachtung ist im Protokoll dokumentiert. Offen: 3 offene Fragen, UX-Hypothese, Datum und Build je Testperson.
+**Status:** 🟢 erledigt. Beobachtung, offene Fragen und beide Hypothesen stehen im Protokoll; die Folien dazu sind in der [Präsentation](../Praesentation/EE26_group6_presentation.pptx) (Kapitel 02).
 
 ## Aufgaben (Folientext)
 
@@ -12,16 +12,16 @@
 - [x] Take notes especially on surprising or contradictory aspects
 
 ### Develop at least 3 open questions
-- [ ] Offene Frage 1: …
-- [ ] Offene Frage 2: …
-- [ ] Offene Frage 3: …
+- [x] Offene Frage 1: Schwierigkeit erhöhen, ohne das Spiel unzugänglich zu machen
+- [x] Offene Frage 2: Dem Spieler zeigen, dass er sich heilen kann
+- [x] Offene Frage 3: Den Gameloop verlängern
 
 Themen laut Folie: design, technology, mechanics, actions, context, interaction, feeling, feedback, decisions, information, progress.
 Leitfragen: Wo gibt es mehrere scheinbar gleichwertige Möglichkeiten, zwischen denen man wählen muss? Wo könnte ein Aspekt eine Verbesserung bringen?
 
 ### Develop relevant hypotheses concerning usability and user experience (1 for each)
 - [x] Usability-Hypothese (z. B. „Feature B erhöht die Usability gegenüber Feature A“) → Ease of Control, im Protokoll
-- [ ] UX-Hypothese (z. B. „Das Spiel bietet in Setting X ein besseres Erlebnis als in Setting Y“)
+- [x] UX-Hypothese (z. B. „Das Spiel bietet in Setting X ein besseres Erlebnis als in Setting Y“) → Progress Feedback in Build B höher als in Build A, im Protokoll
 
 ## Was schon vorliegt
 - Forschungsfrage + H₁/H₀ zu *Ease of Control* stehen in [EE2-Studiendesign.docx](../EE2_Studie-T1-planen/EE2-Studiendesign.docx). Das ist **eine** Usability-Hypothese, ersetzt aber nicht die Beobachtung und die drei offenen Fragen.
