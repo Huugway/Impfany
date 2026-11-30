@@ -2,7 +2,7 @@
 
 **Quelle:** aktualisierte Folie, nur als Screenshot vorhanden: [Aufgabe_EE7.png](Aufgabe_EE7.png). Das zugehörige PDF fehlt, siehe README.
 Ältere Fassung: `EE_WS26_03_Game User Data Analysis.pdf`, Folie 25 → [Aufgabe_EE7_alte-Version.png](Aufgabe_EE7_alte-Version.png)
-**Status:** 🟡 in Arbeit. T2 ist geplant (SoSci-Fragebogen, Hypothesen), Durchführung, Auswertung und Reflexion stehen noch aus.
+**Status:** 🟡 in Arbeit. T2-Daten sind erhoben und exportiert (siehe [T2-Daten](#t2-daten-export-30112026)). Offen: Umgang mit DE03 klären, Auswertung, Diskussion, Reflexion.
 
 > Im ursprünglichen Zeitplan (00_Organisation, Folie 10) gab es noch **EE8 „Plan Experiment T2“**. Die neue EE7-Folie fasst EE7 + EE8 zusammen: T2 planen, durchführen, auswerten, reflektieren.
 
@@ -10,7 +10,7 @@
 
 1. Evaluate the differences between your first (IA) and second (improved by EE4–6) prototypes:
    - [x] Make assumptions and formulate hypotheses using H0/H1 schemes, acknowledging measurability → [Hypothesen T2](#hypothesen-t2-vorschlag-auf-basis-der-commits-im-team-bestätigen) (H1 Progress Feedback, H2 Ease of Control, H3 Clarity of Goals, plus Messbarkeit/Grenzen)
-   - [ ] Plan, conduct and analyze a user study similar to the one you did in EE2+3. *Plan* steht (SoSci `base01`, gleiche Items wie T1), Durchführung und Analyse fehlen.
+   - [ ] Plan, conduct and analyze a user study similar to the one you did in EE2+3. *Plan* steht (SoSci `base01`, gleiche Items wie T1), 8 abgeschlossene Fälle sind erhoben, die Analyse fehlt.
    - [ ] Analyze differences between the results of the two studies
    - [ ] Discuss results in regard to your hypotheses and to the content of this course
 2. - [ ] Reflect on your work and group organization: how do you plan to use the content of this course in the future?
@@ -19,7 +19,7 @@
 - [x] Build A (Stand T1) liegt dem Prof bereits vor (an ihn geschickt) → Abgabe „Type A before improvement“
 - [ ] Build B (nach EE4–6) festhalten → Abgabe „Type B after improvement“
 - [ ] Gleiche Aufgabe, Dauer, Instruktion, PXI-Items und Kodierung wie T1 verwenden. PXI-Items und Kodierung sind in SoSci identisch, Aufgabe, Dauer (10 Min.) und Instruktion beim Testen aus `EE2-Studiendesign.docx` übernehmen.
-- [ ] Neue Erstspielende rekrutieren
+- [ ] Neue Erstspielende rekrutieren: laut DE03 bisher nur 3 von 8
 - [x] SoSci-Fragebogen für T2 angelegt (27.11.2026), siehe unten
 - [ ] Auswertung T2 + Vergleich T1/T2 (Boxplots nebeneinander)
 
@@ -36,6 +36,19 @@ Beide Erhebungen laufen im selben Projekt `impfany-ee2`. Im Export trennt die Sp
 - Bewusst **keine** Frage nach der Testleitung, damit die Umfrage anonym bleibt. Den Nachweis „jede Person ≥ 2 Tests“ führt das Team außerhalb von SoSci, z. B. mit einer Strichliste pro Person ohne Teilnehmerdaten.
 - [ ] Vor dem Start einen Probelauf über den Link `?q=base01` machen und den Testfall danach unter „Erhobene Daten“ löschen.
 - [ ] Optional: In den Einstellungen von `base01` die Option „Vollständigen Interview-Link in der Adresszeile anzeigen“ abschalten, wenn mehrere Personen am selben Laptop antworten.
+
+## T2-Daten (Export 30.11.2026)
+Datei: [Rohdaten/data_impfany-ee2_2026-11-30_13-14.csv](Rohdaten/data_impfany-ee2_2026-11-30_13-14.csv) (UTF-16, Tabulator, numerische Codes)
+
+| `QUESTNNR` | Studie | Fälle | abgeschlossen (`FINISHED` = 1) |
+|---|---|---|---|
+| `base` | T1 | 12 | 10 |
+| `base01` | T2 | 8 | 8 |
+
+- Kodierung wie in T1: PX-Codes 1 bis 7, minus 4 ergibt −3 bis +3. Subskalen wie in der [EE3-Auswertung](../EE3_Auswertung-T1/Aufgabe_EE3.md).
+- DE03: `1` = heute zum ersten Mal, `2` = schon einmal gespielt.
+- **Achtung:** In T2 sind nur 3 Fälle Erstspielende (`CASE` 45, 48, 49). 5 Fälle haben „schon einmal“ angegeben (`CASE` 43, 47, 50, 52, 53). Nach dem Plan oben werden diese nicht ausgewertet, damit wäre n = 3.
+- [ ] Vor der Auswertung im Team entscheiden: weitere Erstspielende erheben, oder alle 8 auswerten und die Abweichung samt möglichem Übungseffekt offenlegen.
 
 ## Hypothesen T2 (Vorschlag auf Basis der Commits, im Team bestätigen)
 
