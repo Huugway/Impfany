@@ -190,5 +190,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f9445876592150043bdadc41546bfc48, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CoinMagnet
-  pickupRadius: 2.2
+  pickupRadius: 3
   flySpeed: 8
