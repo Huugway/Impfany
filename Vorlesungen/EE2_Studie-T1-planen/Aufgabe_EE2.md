@@ -27,7 +27,7 @@ Plan and implement an evaluation with a quantitative questionnaire (optional: co
 ## Noch offen / Aufräumen
 - [ ] Lücken im Studiendesign füllen: *Build oder Commit*, *Testgerät und Startszene*
 - [ ] Lücken in den Einwilligungen füllen: verantwortliche Stelle, Speicherort, Löschfrist
-- [ ] Für die Abgabe den **tatsächlich eingesetzten** SoSci-Fragebogen als XML exportieren (`EE26_group#_sosci.xml`). Die Datei in `Kursmaterial/` ist nur die Kursvorlage.
+- [x] Für die Abgabe den **tatsächlich eingesetzten** SoSci-Fragebogen als XML exportieren (`EE26_group#_sosci.xml`). Die Datei in `Kursmaterial/` ist nur die Kursvorlage. Exportiert: [SoSci/survey.impfany-ee2.2026-11-30.xml](SoSci/survey.impfany-ee2.2026-11-30.xml), für den Upload noch mit Gruppennummer benennen.
 - [ ] Studiendesign + Einwilligungen als PDF für die Abgabe exportieren
 
 ## Dateien
@@ -35,6 +35,7 @@ Plan and implement an evaluation with a quantitative questionnaire (optional: co
 |---|---|
 | `EE2-Studiendesign.docx` | Forschungsfrage, Hypothese, Ablauf, Auswertungsplan |
 | `EE2-Einwilligung-*.docx` | Einwilligungsvorlagen Teilnahme + Fotos |
+| `SoSci/survey.impfany-ee2.2026-11-30.xml` | Eigenes SoSci-Projekt (30.11.2026): Fragen + Fragebögen `base` (T1) und `base01` (T2), ohne Antworten |
 | `Kursmaterial/package_PXI_2026-11-17_komplett.xml` | PXI-Fragenpaket vom Dozenten (SoSci-Import) |
 | `Kursmaterial/material_eval.zip` | Kursmaterial: Ablaufbeispiele, Einwilligungen, SUS, UEQ, Fragebogenbeispiel |
 

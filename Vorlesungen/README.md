@@ -29,7 +29,8 @@ Vorlesungen/
 │   └── Update_*.png                ← aktualisierte Folien (neue Deadline, Präsentationsslots)
 ├── EE1_Beobachtung-Offene-Fragen/  ← Vorlesung 01 + Beobachtungsprotokoll.docx
 ├── EE2_Studie-T1-planen/           ← Vorlesung 02 + Studiendesign, Einwilligungen
-│   └── Kursmaterial/               ← PXI-Vorlage (SoSci-XML), material_eval.zip
+│   ├── Kursmaterial/               ← PXI-Vorlage (SoSci-XML), material_eval.zip
+│   └── SoSci/                      ← eigener Fragebogen-Export (XML, T1 + T2)
 ├── EE3_Auswertung-T1/              ← Vorlesung 03 + Ergebnisse.xlsx
 │   └── Rohdaten/                   ← Einzelscores + SoSci-Export
 ├── EE4_Interface-Analyse/          ← Vorlesung 04
