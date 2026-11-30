@@ -19,6 +19,8 @@ Pro Aufgabe EE1–EE7 gibt es einen Ordner mit Vorlesungs-PDF, Screenshot der Au
 
 Kursweite Lernhilfe mit Lernpfad: [Docs/Impfany/EE-Lerngraph.md](../Docs/Impfany/EE-Lerngraph.md)
 
+**Lernskript zu allen Vorlesungen** (ausformulierte Erklärungen, Quiz-Musterantworten, geprüfte YouTube-Videos): [Lernskript/00_Uebersicht_und_Lernplan.md](Lernskript/00_Uebersicht_und_Lernplan.md)
+
 ## Struktur
 
 ```
@@ -40,6 +42,7 @@ Vorlesungen/
 ├── EE6_Feedback-Systeme/           ← Vorlesung 06
 ├── EE7_Studie-T2-Reflexion/        ← Aufgabenfolie (Screenshot), T2-Plan: SoSci-Link, Hypothesen
 │   └── Rohdaten/                   ← SoSci-Export (T1 + T2)
+├── Lernskript/                     ← Lernskript je Vorlesung: Erklärungen, Quiz-Antworten, Videos
 └── Quiz/                           ← Quiz-PDF Woche 1 + Quizfragen.md (alle Fragen EE0–EE6)
 ```
 
