@@ -25,9 +25,9 @@ Plan and implement an evaluation with a quantitative questionnaire (optional: co
 - [ ] **Nachweisen**, dass *jedes* Teammitglied ≥ 2 Personen getestet hat (Jannis, Hugo, Merlin, Maxim). Aus den anonymen Daten nicht ersichtlich.
 
 ## Noch offen / Aufräumen
-- [ ] Lücken im Studiendesign füllen: *Build oder Commit*, *Testgerät und Startszene*
+- [x] Lücken im Studiendesign füllen: *Build oder Commit* = `ImpfanyBetaBuild1`, *Testgerät und Startszene* = Windows-Laptops mit Tastatur und Maus, Build startet in `SampleScene`
 - [ ] Lücken in den Einwilligungen füllen: verantwortliche Stelle, Speicherort, Löschfrist
-- [x] Für die Abgabe den **tatsächlich eingesetzten** SoSci-Fragebogen als XML exportieren (`EE26_group#_sosci.xml`). Die Datei in `Kursmaterial/` ist nur die Kursvorlage. Exportiert: [SoSci/survey.impfany-ee2.2026-11-30.xml](SoSci/survey.impfany-ee2.2026-11-30.xml), für den Upload noch mit Gruppennummer benennen.
+- [x] Für die Abgabe den **tatsächlich eingesetzten** SoSci-Fragebogen als XML exportieren (`EE26_group6_sosci.xml`). Die Datei in `Kursmaterial/` ist nur die Kursvorlage. Exportiert: [SoSci/EE26_group6_sosci.xml](SoSci/EE26_group6_sosci.xml), bereits mit Gruppennummer 6 benannt.
 - [ ] Studiendesign + Einwilligungen als PDF für die Abgabe exportieren
 
 ## Dateien
@@ -35,7 +35,7 @@ Plan and implement an evaluation with a quantitative questionnaire (optional: co
 |---|---|
 | `EE2-Studiendesign.docx` | Forschungsfrage, Hypothese, Ablauf, Auswertungsplan |
 | `EE2-Einwilligung-*.docx` | Einwilligungsvorlagen Teilnahme + Fotos |
-| `SoSci/survey.impfany-ee2.2026-11-30.xml` | Eigenes SoSci-Projekt (30.11.2026): Fragen + Fragebögen `base` (T1) und `base01` (T2), ohne Antworten |
+| `SoSci/EE26_group6_sosci.xml` | Eigenes SoSci-Projekt (30.11.2026): Fragen + Fragebögen `base` (T1) und `base01` (T2), ohne Antworten |
 | `Kursmaterial/package_PXI_2026-11-17_komplett.xml` | PXI-Fragenpaket vom Dozenten (SoSci-Import) |
 | `Kursmaterial/material_eval.zip` | Kursmaterial: Ablaufbeispiele, Einwilligungen, SUS, UEQ, Fragebogenbeispiel |
 

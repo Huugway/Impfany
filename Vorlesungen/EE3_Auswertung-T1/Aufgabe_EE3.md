@@ -18,7 +18,7 @@
 
 ## Noch offen für die Präsentation
 - [ ] Boxplots als Bild für die Folien exportieren
-- [ ] Nutzerdaten als `EE26_group#_data.xlsx` für die Abgabe vorbereiten
+- [ ] Nutzerdaten als `EE26_group6_data.xlsx` für die Abgabe vorbereiten
 
 ## Dateien
 | Datei | Was | Git |

@@ -9,17 +9,17 @@
 ⚠️ Note 5, wenn jemand fehlt, zu spät kommt oder früher geht. Durchgefallen, wenn mehr als eine Teilnote schlechter als „–“ ist. Deadlines sind kritisch.
 
 ## Upload (Sciebo, Ordner via Mattermost)
-**Alle Dateien mit Präfix `EE26_group#_`** (Gruppennummer eintragen: `__`)
+**Alle Dateien mit Präfix `EE26_group6_`** (Gruppe 6)
 
-- [ ] Präsentationsfolien aller Aufgaben, PDF → `EE26_group#_presentation.pdf`
-- [ ] Nutzerdaten, XLSX (T1 + T2) → `EE26_group#_data.xlsx`
-- [ ] SoSci-Fragebögen, XML (tatsächlich eingesetzt: `base` = T1, `base01` = T2) → `EE26_group#_sosci.xml` (Export liegt in [SoSci/survey.impfany-ee2.2026-11-30.xml](../EE2_Studie-T1-planen/SoSci/survey.impfany-ee2.2026-11-30.xml))
-- [ ] Versuchsaufbau + Plan + Einwilligungen + Arbeitsverteilung, PDF → `EE26_group#_report.pdf`
+- [ ] Präsentationsfolien aller Aufgaben, PDF → `EE26_group6_presentation.pdf`
+- [ ] Nutzerdaten, XLSX (T1 + T2) → `EE26_group6_data.xlsx`
+- [ ] SoSci-Fragebögen, XML (tatsächlich eingesetzt: `base` = T1, `base01` = T2) → `EE26_group6_sosci.xml` (Export liegt in [SoSci/EE26_group6_sosci.xml](../EE2_Studie-T1-planen/SoSci/EE26_group6_sosci.xml))
+- [ ] Versuchsaufbau + Plan + Einwilligungen + Arbeitsverteilung, PDF → `EE26_group6_report.pdf`
 - [ ] Spielprototyp Type A (vor Verbesserung)
 - [ ] Spielprototyp Type B (nach Verbesserung)
 - [ ] Individuelle Reflexion je Person (0,5–1,5 Seiten): Jannis · Hugo · Merlin · Maxim
 - [ ] KI-Erklärung (Entwürfe: `Docs/Abgabe/*-ki-use.md`)
-- [ ] Ggf. alles gezippt → `EE26_group#_submission.zip`
+- [ ] Ggf. alles gezippt → `EE26_group6_submission.zip`
 
 ## Präsentation (20–25 Min + 15–20 Min Fragen)
 Gliederung laut Folie: Spielbeschreibung → Experiment 1 → Verbesserungen (EE4–6) → Experiment 2 → Diskussion → Reflexion

@@ -56,7 +56,7 @@ Alle Impulse aus dem Zeitplan (Folie 10 im Orga-PDF) sind als PDF vorhanden: 00 
 - **Status pflegen:** Wenn eine Teilaufgabe erledigt ist, Checkbox in `Aufgabe_EEx.md` abhaken **und** Status-Tabelle oben anpassen. Nur abhaken, wenn ein Nachweis existiert (Datei, Commit, Folie). Bei Unsicherheit offen lassen und eine Notiz dazuschreiben.
 - **Neue Ergebnisse** (Protokolle, Analysen, Folienentwürfe) in den passenden EE-Ordner legen, nicht in den Root.
 - **Datenschutz:** Keine Namen von Testpersonen und keine unterschriebenen Einwilligungen ins Repo. Anonyme SoSci-Exporte sind ok und kommen nach `EEx_.../Rohdaten/`.
-- **Dateinamen für die Abgabe:** Präfix `EE26_group#_` (siehe Abgabe-Checkliste).
+- **Dateinamen für die Abgabe:** Präfix `EE26_group6_` (siehe Abgabe-Checkliste).
 - **PDFs lesen:** `pdftotext -layout` und `pdftoppm -png -r 110 -f N -l N -singlefile` sind installiert. Aufgabenfolie suchen: nach „Task EE“ greppen.
 - **Spielbezug:** Das Spiel liegt in `ImpfanyGame/` (Unity, Testszene `Assets/Scenes/SampleScene.unity`). Für EE4–EE6 passende Commits mit `git log` finden und in der jeweiligen Checkliste verlinken.
 - **Team:** Hugo (Player, Animation), Maxim (Gegner, Waves), Jannis (Waffen), Merlin (UI, Game States). Rollen: `Docs/Abgabe/Team-roles-and-responsibilities.md`.
