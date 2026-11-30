@@ -25,7 +25,8 @@ Kursweite Lernhilfe mit Lernpfad: [Docs/Impfany/EE-Lerngraph.md](../Docs/Impfany
 Vorlesungen/
 ├── README.md                       ← diese Datei
 ├── 00_Organisation/                ← Vorlesung 00 (Orga + HCI), Zeitplan, Bewertung, Abgabe
-├── Praesentation/                  ← EE26_group6_presentation.pptx (Einstieg + EE1 fertig, Rest als Kapitel angelegt)
+├── Praesentation/                  ← EE26_group6_presentation.pptx (Einstieg + EE1 fertig, Kapitel 03–07 mit Startfolien, Baukasten am Ende)
+│   └── Schrift/                    ← ImpfanyPixel.ttf, vor dem Bearbeiten installieren
 │   ├── Abgabe-Checkliste.md
 │   └── Update_*.png                ← aktualisierte Folien (neue Deadline, Präsentationsslots)
 ├── EE1_Beobachtung-Offene-Fragen/  ← Vorlesung 01 + Beobachtungsprotokoll.docx
