@@ -13,11 +13,13 @@ Pro Aufgabe EE1–EE7 gibt es einen Ordner mit Vorlesungs-PDF, Screenshot der Au
 | EE2 | Studie T1 planen + durchführen (PXI, SoSci) | 🟡 fast fertig | [Aufgabe_EE2.md](EE2_Studie-T1-planen/Aufgabe_EE2.md) |
 | EE3 | Auswertung T1 (Statistik, Boxplots) | 🟢 erledigt | [Aufgabe_EE3.md](EE3_Auswertung-T1/Aufgabe_EE3.md) |
 | EE4 | Interface: Gulfs, Shneiderman, Gestalt, mentale Modelle | 🔴 offen | [Aufgabe_EE4.md](EE4_Interface-Analyse/Aufgabe_EE4.md) |
-| EE5 | Decision Walkthrough + Information Balancing | 🔴 offen | [Aufgabe_EE5.md](EE5_Decision-Walkthrough/Aufgabe_EE5.md) |
+| EE5 | Decision Walkthrough + Information Balancing | 🟢 erledigt | [Aufgabe_EE5.md](EE5_Decision-Walkthrough/Aufgabe_EE5.md) |
 | EE6 | Feedback-Systeme (4 Linsen, SDT, Motivationseffekte) | 🔴 offen | [Aufgabe_EE6.md](EE6_Feedback-Systeme/Aufgabe_EE6.md) |
 | EE7 | Studie T2 (Prototyp A vs. B) + Reflexion | 🟡 T2-Daten da, Auswertung offen | [Aufgabe_EE7.md](EE7_Studie-T2-Reflexion/Aufgabe_EE7.md) |
 
 Kursweite Lernhilfe mit Lernpfad: [Docs/Impfany/EE-Lerngraph.md](../Docs/Impfany/EE-Lerngraph.md)
+
+**Lernskript zu allen Vorlesungen** (ausformulierte Erklärungen, Quiz-Musterantworten, geprüfte YouTube-Videos): [Lernskript/00_Uebersicht_und_Lernplan.md](Lernskript/00_Uebersicht_und_Lernplan.md)
 
 ## Struktur
 
@@ -40,6 +42,7 @@ Vorlesungen/
 ├── EE6_Feedback-Systeme/           ← Vorlesung 06
 ├── EE7_Studie-T2-Reflexion/        ← Aufgabenfolie (Screenshot), T2-Plan: SoSci-Link, Hypothesen
 │   └── Rohdaten/                   ← SoSci-Export (T1 + T2)
+├── Lernskript/                     ← Lernskript je Vorlesung: Erklärungen, Quiz-Antworten, Videos
 └── Quiz/                           ← Quiz-PDF Woche 1 + Quizfragen.md (alle Fragen EE0–EE6)
 ```
 
