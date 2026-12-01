@@ -1,7 +1,7 @@
 # EE6 – Feedback Systems
 
 **Quelle:** `EE_WS26_06_FeedbackSystems.pdf`, Folie 37 · Screenshot: [Aufgabe_EE6.png](Aufgabe_EE6.png)
-**Status:** 🟡 Vier Linsen, Feedback-Loops, controlling vs. informative, SDT und die Effekte fürs Spiel sind fertig. Offen: Motivationseffekte.
+**Status:** 🟢 Alle Punkte bearbeitet.
 
 ## Aufgaben (Folientext)
 
@@ -10,7 +10,7 @@
    - [x] Discuss where your feedback loop is positive/negative × rewarding/punishing and how this affects flow → [Feedback-Loops](#feedback-loops)
    - [x] Discuss where your feedback is controlling/informative and how this affects intrinsic vs. extrinsic motivation → [Controlling vs. informative](#controlling-vs-informative)
    - [x] Match each feedback element with the three SDT needs (**competence, autonomy, relatedness**). Add feedback if a need is not addressed. → [Befunde](#befunde-aus-der-tabelle)
-   - [ ] Discuss motivational effects (suitability, expected effectiveness, **no dark patterns**) from at least two of the groups:
+   - [x] Discuss motivational effects (suitability, expected effectiveness, **no dark patterns**) from at least two of the groups: → [Motivationseffekte](#motivationseffekte)
      Chance & timing · Progress & goal · Pull & habit · Comparison & ending
 2. - [x] Add at least two feedback effects to your game accordingly → vier Effekte, siehe Liste unter der Tabelle
 
@@ -82,6 +82,7 @@ Die Heilung kostet keine Münzen mehr, sondern ist pro Welle die Alternative zum
 - **Build A:** Die Wellen wuchsen, der Spieler nicht. Die Schwierigkeit stieg damit nur über die Gegnerzahl, ohne dass sich der Spieler stärker fühlen konnte.
 - **Gute Spieler (Build B):** Snowball und Leader-Handicap halten sich die Waage. Der Spieler wird stärker, die Wellen auch, die Herausforderung bleibt erhalten.
 - **Schwache Spieler (Build B):** Sie trifft es doppelt, weil die Wellen wachsen und sie wegen der Heilung den Shop verpassen. Hier kann Flow in Frust kippen.
+- **Spätes Spiel (Build B):** Ab einer gewissen Gegnerzahl steigt die Schwierigkeit nicht mehr, während die Items den Spieler weiter beschleunigen, bis sich die Steuerung nicht mehr gut anfühlt. Der Snowball überholt dort das Leader-Handicap. Deshalb endet das Spiel nach Level 10.
 - **Agency (Build B):** Der Spieler löst den Ausgleich selbst aus und entscheidet, wann sich die Heilung lohnt. Laut Vorlesung ist das wichtiger als die Frage Bonus oder Handicap (Gonçalves et al. 2024).
 
 ## Controlling vs. informative
@@ -119,3 +120,35 @@ Befund: Das einzige belohnende Feedback war controlling, informatives Feedback �
 - **Shop ab Level 3:** Der Spieler kann alle drei Items kaufen und entscheidet im Shop nichts mehr. Als Entscheidung bleibt nur „Heilen oder Shop".
 - **Kein Bezugspunkt:** Der erreichte Stand wird nicht rundenübergreifend gespeichert. Der Spieler erfährt nicht, ob er besser war als beim letzten Mal.
 - **Münzen ohne Rückmeldung:** Beim Einsammeln steigt nur der Zähler, es gibt keinen Sound.
+
+## Motivationseffekte
+
+Hauptgruppen sind Progress & goal und Pull & habit, die beiden anderen sind kurz eingeordnet.
+
+### Progress & goal
+
+| Effekt | Build A (T1) | Build B (T2) | Eignung und Wirkung |
+|---|---|---|---|
+| **Goal gradient** (je näher das Ziel, desto mehr Einsatz) | Kein sichtbares Ziel, Münzen nur für Heilung | Itempreis 15 und Münzzähler zeigen den Abstand zum nächsten Kauf. Level und Welle stehen im HUD und erscheinen zusätzlich als PopUp | Passt gut für die Zwischenziele, der Abstand ist jederzeit ablesbar. Das Endziel (Sieg nach Level 10) wird dem Spieler nicht mitgeteilt, auf das Gesamtziel wirkt der Effekt deshalb nicht |
+| **Zeigarnik/Ovsiankina** (Unterbrochenes will man fortsetzen) | GameOver ohne Angabe, wo man stand | „You reached Level X Wave X" benennt die Stelle, an der es abbrach | Passt gut und erzeugt den Impuls „noch ein Run". Kein Druck, weil nichts verfällt |
+
+### Pull & habit
+
+| Effekt | Build A (T1) | Build B (T2) | Eignung und Wirkung |
+|---|---|---|---|
+| **Curiosity / Information gap** | Nichts zu entdecken | Der Spieler muss erkunden, welcher Raum wofür da ist und was das Verlassen auslöst. Der Name der nächsten Welle kündigt an, was kommt | Passt gut, wirkt aber vor allem in den ersten Runs, danach ist die Lücke geschlossen |
+| **Loss aversion** | Heilung kostete Münzen, die sonst wertlos waren, also kein gefühlter Verlust | Heilen heißt, auf den Shop zu verzichten | Macht die Entscheidung gewichtig. Vertretbar, weil der Verlust im Run bleibt |
+| **Streaks, Compulsion loop** | nicht vorhanden | nicht vorhanden | Bewusst weggelassen |
+
+### Chance & timing
+
+Jeder Gegner droppt genau eine Münze. Das ist eine feste, vorhersehbare Belohnung ohne Überraschung (kein Reward Prediction Error): ehrlich, aber wenig aufregend. Auch das Angebot im Shop ist nicht zufällig. Lootboxen und Zufall bei Belohnungen gibt es nicht.
+
+### Comparison & ending
+
+- **Peak-End-Regel:** Das Ende prägt die Erinnerung. Build A endete kommentarlos, Build B endet mit dem erreichten Stand bzw. „You won". Der Fragebogen wird direkt nach diesem Ende ausgefüllt.
+- **Sozialer Vergleich:** Der erreichte Stand lässt sich bisher nur mündlich vergleichen.
+
+### Dark Patterns
+
+Keine: kein Echtgeld, kein Zufall bei Belohnungen, keine Timer oder Streaks über Sessions hinweg, keine vorgetäuschten Beinahe-Erfolge. Die GameOver-Meldung nennt den echten Stand.
