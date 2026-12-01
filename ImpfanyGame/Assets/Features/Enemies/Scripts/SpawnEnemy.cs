@@ -1,4 +1,5 @@
 using System;
+using Impfany.Modifiers;
 using UnityEngine;
 
 public class SpawnEnemyScript : MonoBehaviour
@@ -53,6 +54,21 @@ public class SpawnEnemyScript : MonoBehaviour
     {
         EnemyMovement enemy = Instantiate(bigDemon, GetSpawnPosition(), Quaternion.identity);
         enemy.Init(GetPlayer());
+        EnemyTracker.addEnemy(1);
+        EnemyTracker.addEnemyToList(enemy.gameObject);
+    }
+
+    // Debug: einzelner Gegner mit viel HP und wenig Speed für Demos
+    public void SpawnDemoImp(Vector3 position) => SpawnDemo(imp, position);
+    public void SpawnDemoDemon(Vector3 position) => SpawnDemo(demon, position);
+    public void SpawnDemoBigDemon(Vector3 position) => SpawnDemo(bigDemon, position);
+
+    private void SpawnDemo(EnemyMovement prefab, Vector3 position)
+    {
+        EnemyMovement enemy = Instantiate(prefab, position, Quaternion.identity);
+        enemy.Init(GetPlayer());
+        enemy.GetComponent<EnemyHealth>().health = 50000f;
+        enemy.GetComponent<IModifiable>().Apply(this, Stat.MoveSpeed, 0.1f, cleansable: false);
         EnemyTracker.addEnemy(1);
         EnemyTracker.addEnemyToList(enemy.gameObject);
     }

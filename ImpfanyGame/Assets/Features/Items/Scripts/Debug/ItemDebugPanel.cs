@@ -8,6 +8,7 @@ public class ItemDebugPanel : MonoBehaviour
     [SerializeField] private float spawnDistance = 2f;
 
     private GameFlow gameFlow;
+    private SpawnEnemyScript enemySpawner;
     private PlayerMovement player;
     private Rigidbody2D playerBody;
     private IModifiable playerModifiers;
@@ -83,6 +84,22 @@ public class ItemDebugPanel : MonoBehaviour
 
         GUILayout.Space(10);
         DrawSpawnButton();
+        DrawDemoEnemyButtons();
+    }
+
+    private void DrawDemoEnemyButtons()
+    {
+        if (enemySpawner == null) enemySpawner = FindFirstObjectByType<SpawnEnemyScript>();
+        if (enemySpawner == null) return;
+
+        Vector3 position = (Vector2)player.transform.position + lastDirection * 4f;
+
+        GUILayout.Label("Demo-Gegner (50000 HP, langsam)", labelStyle);
+        GUILayout.BeginHorizontal();
+        if (GUILayout.Button("Imp", buttonStyle)) enemySpawner.SpawnDemoImp(position);
+        if (GUILayout.Button("Demon", buttonStyle)) enemySpawner.SpawnDemoDemon(position);
+        if (GUILayout.Button("Big Demon", buttonStyle)) enemySpawner.SpawnDemoBigDemon(position);
+        GUILayout.EndHorizontal();
     }
 
     private void DrawSpawnButton()
