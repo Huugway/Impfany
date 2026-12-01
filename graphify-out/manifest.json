@@ -48,9 +48,9 @@
     "semantic_hash": ""
   },
   "ImpfanyGame/Assets/Features/Enemies/Scripts/EnemyHealth.cs": {
-    "mtime": 1795726893.1094522,
-    "seen": 1795733065.1344812,
-    "ast_hash": "8d37c5fea8b4f438684cab9fb498608c",
+    "mtime": 1795795017.0826929,
+    "seen": 1796142338.235719,
+    "ast_hash": "97d0db59f98a3e8e45924e44067908d9",
     "semantic_hash": ""
   },
   "ImpfanyGame/Assets/Features/Enemies/Scripts/EnemyMovement.cs": {
@@ -66,21 +66,21 @@
     "semantic_hash": ""
   },
   "ImpfanyGame/Assets/Features/Enemies/Scripts/SpawnEnemy.cs": {
-    "mtime": 1795709550.5088983,
-    "seen": 1795733065.1344867,
-    "ast_hash": "e95cdb3405e8e83d08556ecce6fcc73f",
+    "mtime": 1796142313.918051,
+    "seen": 1796142338.2357259,
+    "ast_hash": "05066d57144574c36796c41727bc9592",
     "semantic_hash": ""
   },
   "ImpfanyGame/Assets/Features/Enemies/Scripts/dropCoin.cs": {
-    "mtime": 1794527679.5710907,
-    "seen": 1795543291.9527633,
-    "ast_hash": "2ecb5b61054b42b77b94afe516d1993c",
+    "mtime": 1795795017.0826929,
+    "seen": 1796142338.2357273,
+    "ast_hash": "820614864614e06de9e8503c226bc72f",
     "semantic_hash": ""
   },
   "ImpfanyGame/Assets/Features/GameFlow/Scripts/GameFlow.cs": {
-    "mtime": 1795703745.013451,
-    "seen": 1795703759.885248,
-    "ast_hash": "d3fd1daf72306e355ff5d46981af88f8",
+    "mtime": 1795795017.0841987,
+    "seen": 1796142338.235731,
+    "ast_hash": "639e363f924c7ff996aa2da1981f9252",
     "semantic_hash": ""
   },
   "ImpfanyGame/Assets/Features/GameFlow/Scripts/GameStatus.cs": {
@@ -120,15 +120,15 @@
     "semantic_hash": ""
   },
   "ImpfanyGame/Assets/Features/Player/Scripts/Camera/CameraFollow.cs": {
-    "mtime": 1794521008.6085246,
-    "seen": 1795543291.9527693,
-    "ast_hash": "2d6e9856fe2b2f88250c38db6c8b1102",
+    "mtime": 1795795017.0902474,
+    "seen": 1796142338.2357593,
+    "ast_hash": "002f403bb7518ee6e97f9e83ba08b69f",
     "semantic_hash": ""
   },
   "ImpfanyGame/Assets/Features/Player/Scripts/Camera/CameraZoom.cs": {
-    "mtime": 1794483310.1933377,
-    "seen": 1795543291.9527702,
-    "ast_hash": "994afdc68c8093e9caf3cb99aba502c7",
+    "mtime": 1795795017.0902474,
+    "seen": 1796142338.2357607,
+    "ast_hash": "358fb4acbcae8ede6237bb83bf15d5ba",
     "semantic_hash": ""
   },
   "ImpfanyGame/Assets/Features/Player/Scripts/Interfaces/IPlayerDamageable.cs": {
@@ -177,12 +177,6 @@
     "mtime": 1794533898.7838845,
     "seen": 1795543291.9527783,
     "ast_hash": "a5ea378de249e7426f010bd531f88884",
-    "semantic_hash": ""
-  },
-  "ImpfanyGame/Assets/Features/Player/Scripts/ToReplace/PlayerCoinHeal.cs": {
-    "mtime": 1794533898.7948992,
-    "seen": 1795543291.952779,
-    "ast_hash": "6fbe3db7357d32f3228371b75c93cc13",
     "semantic_hash": ""
   },
   "ImpfanyGame/Assets/Features/Player/Scripts/WeaponHolder/WeaponAim.cs": {
@@ -419,12 +413,6 @@
     "ast_hash": "37e782bbfbcae5970783aaf1640d66c0",
     "semantic_hash": ""
   },
-  "Vorlesungen/EE_WS26_02_Evaluating Experiences.pdf": {
-    "mtime": 1795540797.9802606,
-    "seen": 1795543291.9528158,
-    "ast_hash": "9b2b22237f301aa4241a69dcd1ab0519",
-    "semantic_hash": ""
-  },
   "ImpfanyGame/Assets/Art/Sprites/Arena/ArenaPH.png": {
     "mtime": 1794357143.4360025,
     "seen": 1795543291.9528165,
@@ -570,9 +558,9 @@
     "semantic_hash": ""
   },
   "ImpfanyGame/Assets/Features/Items/Scripts/Debug/ItemDebugPanel.cs": {
-    "mtime": 1795703744.9528942,
-    "seen": 1795703759.8852582,
-    "ast_hash": "4725bb7cc6df18ac95e383caa48060df",
+    "mtime": 1796142313.9195535,
+    "seen": 1796142338.2357488,
+    "ast_hash": "f1227d0d6076689c31dabd603263ca9b",
     "semantic_hash": ""
   },
   "ImpfanyGame/Assets/Features/Enemies/Scripts/EnemyHitFlash.cs": {
@@ -606,9 +594,9 @@
     "semantic_hash": ""
   },
   "ImpfanyGame/Assets/Features/Shop/Scripts/ShopItemSpawner.cs": {
-    "mtime": 1795704874.300393,
-    "seen": 1795705404.9002244,
-    "ast_hash": "9ed7321c631a59888201c8286a1038e5",
+    "mtime": 1795795017.09176,
+    "seen": 1796142338.2357857,
+    "ast_hash": "f08888c40efc8ab3095ffa2d6e5659df",
     "semantic_hash": ""
   },
   "ImpfanyGame/Assets/Features/Weapons/Scripts/AttackBehaviours/MeeleCone/MeleeConeAttackBehaviour.cs": {
@@ -672,9 +660,9 @@
     "semantic_hash": ""
   },
   "Docs/Impfany/EE-Lerngraph.md": {
-    "mtime": 1795552943.5162137,
-    "seen": 1795703759.8853092,
-    "ast_hash": "1a9689cecd5e0ac448c45bdd020b1e47",
+    "mtime": 1796047369.568424,
+    "seen": 1796142338.235814,
+    "ast_hash": "5e5da655ded0eae99fdeee55c62cab11",
     "semantic_hash": ""
   },
   "ImpfanyGame/Assets/Features/Items/Prefabs/028 - The Belt.png": {
@@ -3473,18 +3461,6 @@
     "ast_hash": "5e0f0e26c2ca02eaa0d8b8d15fd60829",
     "semantic_hash": ""
   },
-  "ImpfanyGame/Assets/Art/Sprite-0001-Recovered-export.png": {
-    "mtime": 1795731650.3388007,
-    "seen": 1795733065.1345716,
-    "ast_hash": "d3caed185b738eb135747b19c2d19622",
-    "semantic_hash": ""
-  },
-  "ImpfanyGame/Assets/Art/Sprite-0001-Recovered.png": {
-    "mtime": 1795731604.5856707,
-    "seen": 1795733065.1345727,
-    "ast_hash": "6c64887b8dafcb29cb422f9d70ae3ced",
-    "semantic_hash": ""
-  },
   "ImpfanyGame/Assets/Features/Coin/coin2_16x16.png": {
     "mtime": 1795726893.0613444,
     "seen": 1795733065.135009,
@@ -3609,6 +3585,750 @@
     "mtime": 1795733550.5812194,
     "seen": 1795733553.6773708,
     "ast_hash": "1c97ee1b77d137036d92e29d1f754a28",
+    "semantic_hash": ""
+  },
+  "ImpfanyGame/Assets/Features/GameFlow/Scripts/DamageVignette.cs": {
+    "mtime": 1795795017.0826929,
+    "seen": 1796142338.235729,
+    "ast_hash": "109a9b2f737f91e51f5883e4ad57ef44",
+    "semantic_hash": ""
+  },
+  "ImpfanyGame/Assets/Features/GameFlow/Scripts/UI/GameOverTextPresenter.cs": {
+    "mtime": 1795795017.0841987,
+    "seen": 1796142338.2357347,
+    "ast_hash": "feda56063d18ff482ad6d01c03992d2f",
+    "semantic_hash": ""
+  },
+  "ImpfanyGame/Assets/Features/Items/Scripts/HealHeart.cs": {
+    "mtime": 1795795017.087221,
+    "seen": 1796142338.2357504,
+    "ast_hash": "e2a5976ea05f5591d7043938b9ad9fc1",
+    "semantic_hash": ""
+  },
+  "ImpfanyGame/Assets/Features/Items/Scripts/HeartLightPulse.cs": {
+    "mtime": 1795795017.0887375,
+    "seen": 1796142338.2357519,
+    "ast_hash": "02b45f02b9924f715664525c62569b45",
+    "semantic_hash": ""
+  },
+  "ImpfanyGame/Assets/Features/Shop/Scripts/PostWaveLights.cs": {
+    "mtime": 1795795017.0902474,
+    "seen": 1796142338.2357829,
+    "ast_hash": "4cbfcb7bb4ac9287a4ca57701025170f",
+    "semantic_hash": ""
+  },
+  "ImpfanyGame/Assets/Features/Shop/Scripts/ShopCameraTrigger.cs": {
+    "mtime": 1795795017.09176,
+    "seen": 1796142338.2357845,
+    "ast_hash": "16b67fd9a3d108cbf5b530aed29eead4",
+    "semantic_hash": ""
+  },
+  "Docs/Impfany/Decision Walkthrough.md": {
+    "mtime": 1796136847.417824,
+    "seen": 1796142338.235813,
+    "ast_hash": "b7d00aafa531e47aab4e4dadd0debaeb",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/00_Organisation/Abgabe-Checkliste.md": {
+    "mtime": 1796047369.5767863,
+    "seen": 1796142338.2358427,
+    "ast_hash": "263e3aee0dd6e9754db45f1916ecaad0",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/EE1_Beobachtung-Offene-Fragen/Aufgabe_EE1.md": {
+    "mtime": 1796047369.583332,
+    "seen": 1796142338.235844,
+    "ast_hash": "2854ca94fac32dcf75a5ccea93899d9b",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/EE2_Studie-T1-planen/Aufgabe_EE2.md": {
+    "mtime": 1796047369.5949702,
+    "seen": 1796142338.2358453,
+    "ast_hash": "3e1eb537a5ebe345c1173f1607a76bfb",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/EE2_Studie-T1-planen/EE2_Testdurchfuehrung.md": {
+    "mtime": 1796047369.629894,
+    "seen": 1796142338.2358463,
+    "ast_hash": "631d903f8425b6122fb24e7eaa0e5838",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/EE3_Auswertung-T1/Aufgabe_EE3.md": {
+    "mtime": 1796047369.642595,
+    "seen": 1796142338.2358477,
+    "ast_hash": "b55034cd76b9cdf264dda7f367b343f2",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/EE4_Interface-Analyse/Aufgabe_EE4.md": {
+    "mtime": 1796040082.399866,
+    "seen": 1796142338.2358487,
+    "ast_hash": "c0f6b6ae3e6135b57de67b9873ef9125",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/EE5_Decision-Walkthrough/Aufgabe_EE5.md": {
+    "mtime": 1796051587.0513475,
+    "seen": 1796142338.2358496,
+    "ast_hash": "97065712b1605140ab41621c5a4880fb",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/EE5_Decision-Walkthrough/EE5_Walkthrough.md": {
+    "mtime": 1796051587.0433154,
+    "seen": 1796142338.2358506,
+    "ast_hash": "cf767fe3f6e03eb19b058d53998b38ea",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/EE6_Feedback-Systeme/Aufgabe_EE6.md": {
+    "mtime": 1796040082.4793398,
+    "seen": 1796142338.2358515,
+    "ast_hash": "3a6291693d030da8c9294ee581f88961",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/EE7_Studie-T2-Reflexion/Aufgabe_EE7.md": {
+    "mtime": 1796047369.649313,
+    "seen": 1796142338.2358527,
+    "ast_hash": "6d7cf96534ebb9aca362a1adb0ae14d2",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/00_Uebersicht_und_Lernplan.md": {
+    "mtime": 1796053388.559494,
+    "seen": 1796142338.2358541,
+    "ast_hash": "bc6488fbd74640da75693771fb73a62a",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/01_EE0_HCI_Usability_UX.md": {
+    "mtime": 1796053388.5600026,
+    "seen": 1796142338.2358553,
+    "ast_hash": "71ae8b68560e754de6d4ce7f3ca359ce",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/02_EE1_Game_User_Research_Methoden.md": {
+    "mtime": 1796053388.5600026,
+    "seen": 1796142338.2358563,
+    "ast_hash": "1b9f27b312a4af4a750c61cc47316760",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/03_EE2_Game_Experience_Experimente.md": {
+    "mtime": 1796053388.5600026,
+    "seen": 1796142338.2358577,
+    "ast_hash": "f28bbd7431ec55c1748169758ec9b569",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/04_EE3_Datenanalyse_Statistik.md": {
+    "mtime": 1796053388.5615098,
+    "seen": 1796142338.235859,
+    "ast_hash": "c638bbcc48810d07a5f1642485aee364",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/05_EE4_Understanding_the_User.md": {
+    "mtime": 1796053388.5615098,
+    "seen": 1796142338.2358599,
+    "ast_hash": "55f3322c32b976809ce805c28e4df92c",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/06_EE5_Decisions_Information_Balancing.md": {
+    "mtime": 1796053388.562511,
+    "seen": 1796142338.235861,
+    "ast_hash": "ffff555ce3aae1bc6563a98b2e4118af",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/07_EE6_Feedback_Reward_Systems.md": {
+    "mtime": 1796053388.5630133,
+    "seen": 1796142338.2358618,
+    "ast_hash": "7628e7778e9607af2fa573c61d5b1284",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Quiz/Quizfragen.md": {
+    "mtime": 1796040082.5434735,
+    "seen": 1796142338.2358627,
+    "ast_hash": "3dceec452b8f7cb392041c481e078834",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/README.md": {
+    "mtime": 1796053388.6590738,
+    "seen": 1796142338.235864,
+    "ast_hash": "f26e45794c3866f91e5ceeef4d429d02",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/00_Organisation/EE_WS26_00_Organization and HCI Definitions.pdf": {
+    "mtime": 1796040082.165308,
+    "seen": 1796142338.2358665,
+    "ast_hash": "add716d67396f62085f2700734a22ca7",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/EE1_Beobachtung-Offene-Fragen/EE_WS26_01_IntroGameUserResearch.pdf": {
+    "mtime": 1796040082.2477646,
+    "seen": 1796142338.235868,
+    "ast_hash": "ce074c6ca99cb6d98bd63c7386178ec1",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/EE2_Studie-T1-planen/EE2-Data-Agreement.pdf": {
+    "mtime": 1796047369.6010492,
+    "seen": 1796142338.2358687,
+    "ast_hash": "a80ea18392998443f82a0be35e8f8a4b",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/EE2_Studie-T1-planen/EE2-Studiendesign.pdf": {
+    "mtime": 1796047369.6151974,
+    "seen": 1796142338.23587,
+    "ast_hash": "65590fe5dc95b47a40956efbd0be1e8a",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/EE2_Studie-T1-planen/EE2_Gesamtdokument.pdf": {
+    "mtime": 1796047369.6222863,
+    "seen": 1796142338.235871,
+    "ast_hash": "8e98db6d9830000ca968bf37817d006c",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/EE2_Studie-T1-planen/EE_WS26_02_Evaluating Experiences.pdf": {
+    "mtime": 1796040082.302821,
+    "seen": 1796142338.235872,
+    "ast_hash": "9b2b22237f301aa4241a69dcd1ab0519",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/EE3_Auswertung-T1/EE_WS26_03_Game User Data Analysis.pdf": {
+    "mtime": 1796040082.3777244,
+    "seen": 1796142338.235873,
+    "ast_hash": "0495eb3cd83455801b0eba500626c891",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/EE4_Interface-Analyse/EE_WS26_04_Understanding the User.pdf": {
+    "mtime": 1796040082.43029,
+    "seen": 1796142338.235874,
+    "ast_hash": "af309ee56dde2238e806d7b49fa5e9de",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/EE5_Decision-Walkthrough/EE_WS26_05_InformationBalancing.pdf": {
+    "mtime": 1796040082.471255,
+    "seen": 1796142338.2358754,
+    "ast_hash": "2d38790aff5f3ff61db82e06b6467383",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/EE6_Feedback-Systeme/EE_WS26_06_FeedbackSystems.pdf": {
+    "mtime": 1796040082.5056407,
+    "seen": 1796142338.2358766,
+    "ast_hash": "0fb353ff446d8333fcc9eb13513e93f0",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Quiz/EE_WS26_QuizFragen_Week1.pdf": {
+    "mtime": 1796040082.5378976,
+    "seen": 1796142338.2358773,
+    "ast_hash": "84cc6c1887952507c51f146cb6a3ece7",
+    "semantic_hash": ""
+  },
+  "ImpfanyGame/Assets/Art/15c.png": {
+    "mtime": 1795736300.5726306,
+    "seen": 1796142338.2358785,
+    "ast_hash": "4f439e45ab407e22c04b65e98b516cca",
+    "semantic_hash": ""
+  },
+  "ImpfanyGame/Assets/Features/Items/Prefabs/E.png": {
+    "mtime": 1795733450.252977,
+    "seen": 1796142338.2367964,
+    "ast_hash": "1c97ee1b77d137036d92e29d1f754a28",
+    "semantic_hash": ""
+  },
+  "ImpfanyGame/Assets/Features/Items/Prefabs/heart.png": {
+    "mtime": 1795795017.0867176,
+    "seen": 1796142338.236798,
+    "ast_hash": "516a167d294721aa27415bcd2a34352f",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/00_Organisation/Abgabe-Liste.png": {
+    "mtime": 1796040082.1128838,
+    "seen": 1796142338.2368069,
+    "ast_hash": "2222bc0c97dfcea3e68a86ce215108f9",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/00_Organisation/Bewertung_Teil3.png": {
+    "mtime": 1796040082.137098,
+    "seen": 1796142338.2368083,
+    "ast_hash": "7ec10e980df1c6a1d94a39298fc6e4fb",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/00_Organisation/Update_Abgabe-Mi-2026-12-02.png": {
+    "mtime": 1796040082.1728926,
+    "seen": 1796142338.2368093,
+    "ast_hash": "9f3c42c2e256b1833e53c7862d403ad4",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/00_Organisation/Update_Praesentation-Zeitplan-2026-12-03.png": {
+    "mtime": 1796040082.1809654,
+    "seen": 1796142338.2368104,
+    "ast_hash": "c82e0c188adebd00a37b7de91829adf1",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/00_Organisation/Zeitplan_EE1-EE8.png": {
+    "mtime": 1796040082.1900125,
+    "seen": 1796142338.2368116,
+    "ast_hash": "71154b293795f627b0fee248c828cdf4",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/EE1_Beobachtung-Offene-Fragen/Aufgabe_EE1.png": {
+    "mtime": 1796040082.2237704,
+    "seen": 1796142338.2368124,
+    "ast_hash": "960f9cf4f52e83a9f922299ad0e38096",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/EE2_Studie-T1-planen/Aufgabe_EE2.png": {
+    "mtime": 1796040082.263908,
+    "seen": 1796142338.2368135,
+    "ast_hash": "33a2c4bff56d1955cbbc6e26d28ac926",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/EE3_Auswertung-T1/Aufgabe_EE3.png": {
+    "mtime": 1796040082.3666196,
+    "seen": 1796142338.2368145,
+    "ast_hash": "9e045c0acaa2e6baacc1a4f8da3e34a4",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/EE4_Interface-Analyse/Aufgabe_EE4.png": {
+    "mtime": 1796040082.409489,
+    "seen": 1796142338.2368157,
+    "ast_hash": "6970dbddb9ab13fb72a4228ceaff6134",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/EE5_Decision-Walkthrough/Aufgabe_EE5.png": {
+    "mtime": 1796040082.4510865,
+    "seen": 1796142338.2368166,
+    "ast_hash": "609d90cb44d35fcd231d079806dbdbad",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/EE5_Decision-Walkthrough/EE5_Nachher_HealRoom.png": {
+    "mtime": 1796049967.5815356,
+    "seen": 1796142338.2368174,
+    "ast_hash": "d7dda40c1cfb713bd622aca931d36790",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/EE5_Decision-Walkthrough/EE5_Nachher_Shop.png": {
+    "mtime": 1796049923.6325302,
+    "seen": 1796142338.2368183,
+    "ast_hash": "29c7035d72f7367b30c17969b6710c8a",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/EE5_Decision-Walkthrough/EE5_Vorher_BuildA.png": {
+    "mtime": 1796050203.094501,
+    "seen": 1796142338.2368195,
+    "ast_hash": "11a4e320b15a796ed68ac8c72d1b563f",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/EE5_Decision-Walkthrough/ImpfanyGame_20HU91hTDP.png": {
+    "mtime": 1796138345.6267838,
+    "seen": 1796142338.2368205,
+    "ast_hash": "f6ebb89ac5e2b617d1d75489cf6aaaf9",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/EE5_Decision-Walkthrough/ImpfanyGame_Nq29Hi7AIv.png": {
+    "mtime": 1796138380.1494615,
+    "seen": 1796142338.2368214,
+    "ast_hash": "22c490a4141f16a99f62288bde36fc45",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/EE5_Decision-Walkthrough/ImpfanyGame_xRxGrI1I11.png": {
+    "mtime": 1796138354.3483045,
+    "seen": 1796142338.2368226,
+    "ast_hash": "2f016a1fb4190f1fd030f3546b55a160",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/EE5_Decision-Walkthrough/scope-folie-dunkel.png": {
+    "mtime": 1796137404.9142387,
+    "seen": 1796142338.2368238,
+    "ast_hash": "37f183e89c629edcb429330c6c2fe767",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/EE5_Decision-Walkthrough/spielablauf-folie-dunkel.png": {
+    "mtime": 1796137167.5398493,
+    "seen": 1796142338.2368248,
+    "ast_hash": "a7441b6a727f4ec5bd028fc8788dd650",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/EE5_Decision-Walkthrough/spielablauf-folie.png": {
+    "mtime": 1796137081.290091,
+    "seen": 1796142338.2368257,
+    "ast_hash": "6750566df7e7103be60ec616601b4ef3",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/EE6_Feedback-Systeme/Aufgabe_EE6.png": {
+    "mtime": 1796040082.488431,
+    "seen": 1796142338.236827,
+    "ast_hash": "4a6096960003157b44639c73bc1f6231",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/EE7_Studie-T2-Reflexion/Aufgabe_EE7.png": {
+    "mtime": 1796040082.52116,
+    "seen": 1796142338.2368279,
+    "ast_hash": "ed7023875318eaf2a4e389a18926a906",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/EE7_Studie-T2-Reflexion/Aufgabe_EE7_alte-Version.png": {
+    "mtime": 1796040082.5302908,
+    "seen": 1796142338.236829,
+    "ast_hash": "95680329013e2b40a70dd6d381e69140",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee0/folie35.png": {
+    "mtime": 1796053388.5655532,
+    "seen": 1796142338.2368302,
+    "ast_hash": "17d5d412d699621f311d4a1100895a24",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee0/folie36.png": {
+    "mtime": 1796053388.566063,
+    "seen": 1796142338.2368326,
+    "ast_hash": "1de695494c274f55047fb56668a52472",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee0/folie39.png": {
+    "mtime": 1796053388.567569,
+    "seen": 1796142338.2368345,
+    "ast_hash": "e5dea1b2c0c791871d5d9cc4f29c59f2",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee0/folie40.png": {
+    "mtime": 1796053388.5690796,
+    "seen": 1796142338.236836,
+    "ast_hash": "d19160a79629d1a768d8f8631b4d131c",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee1/folie02.png": {
+    "mtime": 1796053388.5705924,
+    "seen": 1796142338.236837,
+    "ast_hash": "e8c4096812650a5763db93dd79959308",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee1/folie20.png": {
+    "mtime": 1796053388.5721006,
+    "seen": 1796142338.2368379,
+    "ast_hash": "274f7586d3ee86c44dab975685a3016f",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee1/folie21.png": {
+    "mtime": 1796053388.573625,
+    "seen": 1796142338.236839,
+    "ast_hash": "2903a21ff903ee5451492c8884fea9c6",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee1/folie22.png": {
+    "mtime": 1796053388.5741346,
+    "seen": 1796142338.2368405,
+    "ast_hash": "1aeb9925d8ddd79915f7a1dc943a042c",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee1/folie25.png": {
+    "mtime": 1796053388.5756378,
+    "seen": 1796142338.2368414,
+    "ast_hash": "a673bc0be866c725e27638913487cc98",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee1/folie27.png": {
+    "mtime": 1796053388.5781455,
+    "seen": 1796142338.2368429,
+    "ast_hash": "24338b2d0849372ff4d8ebd335f74251",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee1/folie29.png": {
+    "mtime": 1796053388.578648,
+    "seen": 1796142338.2368438,
+    "ast_hash": "6041e718e7d2c3217e065fc542d1ee88",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee1/folie31.png": {
+    "mtime": 1796053388.5801542,
+    "seen": 1796142338.2368457,
+    "ast_hash": "0c1c6a3ef5c41d85395d29a9453bea1a",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee1/folie32.png": {
+    "mtime": 1796053388.5821762,
+    "seen": 1796142338.2368484,
+    "ast_hash": "fb5301f83e80e7260666fff9edd85cf0",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee2/folie06.png": {
+    "mtime": 1796053388.5837002,
+    "seen": 1796142338.2368503,
+    "ast_hash": "69258b8d058cd031a88935d80fcdc25a",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee2/folie07.png": {
+    "mtime": 1796053388.5847137,
+    "seen": 1796142338.2368522,
+    "ast_hash": "80fae94a147e18da1537d1e2f8be24cf",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee2/folie20.png": {
+    "mtime": 1796053388.587222,
+    "seen": 1796142338.2368543,
+    "ast_hash": "184eca857cd15a9ff75d69118940b1e4",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee2/folie21.png": {
+    "mtime": 1796053388.5877244,
+    "seen": 1796142338.2368562,
+    "ast_hash": "3dc95753fdcc7f3addc66b6f9e6b6712",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee2/folie25.png": {
+    "mtime": 1796053388.5892308,
+    "seen": 1796142338.2368584,
+    "ast_hash": "1668cb2af217b2f0b54eb7226f6aec8c",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee3/folie06.png": {
+    "mtime": 1796053388.5907416,
+    "seen": 1796142338.2368605,
+    "ast_hash": "44fa437d51ade78cd738003dcdd0329b",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee3/folie08.png": {
+    "mtime": 1796053388.5917428,
+    "seen": 1796142338.2368622,
+    "ast_hash": "b14fd2e2d120fc6e2b50143d2cf7a680",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee3/folie15.png": {
+    "mtime": 1796053388.592753,
+    "seen": 1796142338.2368643,
+    "ast_hash": "472f2f04d7a7d9603938e70e1e89fd2d",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee3/folie17.png": {
+    "mtime": 1796053388.5932887,
+    "seen": 1796142338.2368665,
+    "ast_hash": "e1312149d01c795da1869061c9a4a1e7",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee3/folie18.png": {
+    "mtime": 1796053388.5947921,
+    "seen": 1796142338.23689,
+    "ast_hash": "33e11d8607b49fba5a2223c4d850d530",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee3/folie19.png": {
+    "mtime": 1796053388.5947921,
+    "seen": 1796142338.2368927,
+    "ast_hash": "1241ae019a2d2975860c1366077fae22",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee3/folie20.png": {
+    "mtime": 1796053388.5962996,
+    "seen": 1796142338.2368946,
+    "ast_hash": "55f4ad8a6819a25fd9b255bbb7fc7557",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee3/folie21.png": {
+    "mtime": 1796053388.5978117,
+    "seen": 1796142338.2368965,
+    "ast_hash": "427af1200c3a8789ab9cf92e0802906f",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee3/folie22.png": {
+    "mtime": 1796053388.5993235,
+    "seen": 1796142338.2368987,
+    "ast_hash": "f9ef07ca978eea9732ddbc3a8276a8ce",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee4/folie04.png": {
+    "mtime": 1796053388.6018553,
+    "seen": 1796142338.2369008,
+    "ast_hash": "14a500b9a94bd908d4d6cbdb0cbb44a8",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee4/folie05.png": {
+    "mtime": 1796053388.6038716,
+    "seen": 1796142338.2369027,
+    "ast_hash": "928ccef3cf40ee4ea8efbbb645ea840f",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee4/folie08.png": {
+    "mtime": 1796053388.6053817,
+    "seen": 1796142338.2369046,
+    "ast_hash": "93111e4200352067e97a2acf8b6af9dd",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee4/folie11.png": {
+    "mtime": 1796053388.605884,
+    "seen": 1796142338.2369068,
+    "ast_hash": "f2f8d3ad798cc3b24693693d8fe55d94",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee4/folie12.png": {
+    "mtime": 1796053388.6073904,
+    "seen": 1796142338.236909,
+    "ast_hash": "6164e60d34c0113b74dbb097f08826ad",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee4/folie13.png": {
+    "mtime": 1796053388.6099527,
+    "seen": 1796142338.2369106,
+    "ast_hash": "211f7479f4d53f9120d97e09930d667a",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee4/folie16.png": {
+    "mtime": 1796053388.6114905,
+    "seen": 1796142338.236913,
+    "ast_hash": "e226fa149f3681814f81fb7be80efc5d",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee4/folie17.png": {
+    "mtime": 1796053388.6140225,
+    "seen": 1796142338.2369149,
+    "ast_hash": "4ac682a3fb78d645d9ec56be740fc082",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee4/folie18.png": {
+    "mtime": 1796053388.6150496,
+    "seen": 1796142338.236917,
+    "ast_hash": "69e7d1abe62a680975c17d8ebab93386",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee4/folie19.png": {
+    "mtime": 1796053388.6150496,
+    "seen": 1796142338.2369187,
+    "ast_hash": "3585edebdb13e28e3e1c9aa05db3e451",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee4/folie20.png": {
+    "mtime": 1796053388.6175656,
+    "seen": 1796142338.2369206,
+    "ast_hash": "3b4354d24d0b8c0808e4f06932dcda06",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee4/folie21.png": {
+    "mtime": 1796053388.6180682,
+    "seen": 1796142338.236923,
+    "ast_hash": "5d67c743eaaa8954efeb48830040573b",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee4/folie22.png": {
+    "mtime": 1796053388.6195724,
+    "seen": 1796142338.236925,
+    "ast_hash": "fc5c01f0a058663febf2f9f11c5cefae",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee4/folie27.png": {
+    "mtime": 1796053388.6236544,
+    "seen": 1796142338.2369268,
+    "ast_hash": "d2c8f57c68758195a2349a18f46db2dd",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee4/folie28.png": {
+    "mtime": 1796053388.6251729,
+    "seen": 1796142338.2369292,
+    "ast_hash": "e1de319226ae5ccd6787f27688632ac1",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee4/folie29.png": {
+    "mtime": 1796053388.6266892,
+    "seen": 1796142338.236931,
+    "ast_hash": "c35e315a646c57b5a89ce99ada073e45",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee4/folie32.png": {
+    "mtime": 1796053388.6292198,
+    "seen": 1796142338.2369335,
+    "ast_hash": "665083b494c45e722d835aaa2d2be89d",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee4/folie35.png": {
+    "mtime": 1796053388.6307237,
+    "seen": 1796142338.2369354,
+    "ast_hash": "2a78179178255459fc071681234c5658",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee5/folie08.png": {
+    "mtime": 1796053388.6322303,
+    "seen": 1796142338.2369375,
+    "ast_hash": "9136153433c6a7426ab4c4cb5b83de62",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee5/folie10.png": {
+    "mtime": 1796053388.6332545,
+    "seen": 1796142338.2369392,
+    "ast_hash": "c36bae0f4fff9c639b13a82f266ac04b",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee5/folie11.png": {
+    "mtime": 1796053388.6362748,
+    "seen": 1796142338.236941,
+    "ast_hash": "85c2466d3a5b1f1e45cc1a23a3b530fa",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee5/folie18.png": {
+    "mtime": 1796053388.6377802,
+    "seen": 1796142338.236943,
+    "ast_hash": "369e908d0ad0503312ca185eb0ba7e92",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee6/folie05.png": {
+    "mtime": 1796053388.6418557,
+    "seen": 1796142338.2369454,
+    "ast_hash": "484a9d12b2a0ebfd7279dbbef7cc056f",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee6/folie06.png": {
+    "mtime": 1796053388.6428754,
+    "seen": 1796142338.2369475,
+    "ast_hash": "4c46d7b27a54658c442bc55e412b4453",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee6/folie07.png": {
+    "mtime": 1796053388.6438906,
+    "seen": 1796142338.2369494,
+    "ast_hash": "64dd435348efe1fe3a7d15d1d9b04cc1",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee6/folie09.png": {
+    "mtime": 1796053388.6454039,
+    "seen": 1796142338.2369514,
+    "ast_hash": "126b89636aa12bd665ded18014c6299c",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee6/folie10.png": {
+    "mtime": 1796053388.6454039,
+    "seen": 1796142338.2369533,
+    "ast_hash": "d274e7a1c6872a0fc2c6e2a9013a38fc",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee6/folie12.png": {
+    "mtime": 1796053388.6474261,
+    "seen": 1796142338.2369552,
+    "ast_hash": "cab180fbae13966996226b94407054f1",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee6/folie13.png": {
+    "mtime": 1796053388.6479359,
+    "seen": 1796142338.236957,
+    "ast_hash": "45460e75676be03de40cc74ef247f004",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee6/folie14.png": {
+    "mtime": 1796053388.6504571,
+    "seen": 1796142338.2369592,
+    "ast_hash": "b2bfc7de91e9c42d7aa9b1172ad06093",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee6/folie17.png": {
+    "mtime": 1796053388.6504571,
+    "seen": 1796142338.2369616,
+    "ast_hash": "0b0af859c54bbc53c8020c549b06668b",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee6/folie19.png": {
+    "mtime": 1796053388.654044,
+    "seen": 1796142338.2369635,
+    "ast_hash": "f23e698a2ffc1d0efa74092dadab689a",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee6/folie29.png": {
+    "mtime": 1796053388.65706,
+    "seen": 1796142338.2369657,
+    "ast_hash": "85ec18db5bba95be4c88fb3a4c36bf19",
+    "semantic_hash": ""
+  },
+  "Vorlesungen/Lernskript/img/ee6/folie34.png": {
+    "mtime": 1796053388.6585667,
+    "seen": 1796142338.2369676,
+    "ast_hash": "afb368c2d2ac4ae0c11944396f2d51c0",
     "semantic_hash": ""
   }
 }
