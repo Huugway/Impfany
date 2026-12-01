@@ -1,0 +1,199 @@
+{
+  "main": {
+    "id": "4a74a214819e7750",
+    "type": "split",
+    "children": [
+      {
+        "id": "151bd6f9238f2852",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5a1e4e874c887f58",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Vorlesungen/Lernskript/02_EE1_Game_User_Research_Methoden.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "02_EE1_Game_User_Research_Methoden"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "60ec2695f7a66a38",
+    "type": "split",
+    "children": [
+      {
+        "id": "36fdad117f4d7f47",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2f1f96e1a569f906",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "ceadfd4e27b10ed3",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "df456e123fa8f302",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "ad26073176e87408",
+    "type": "split",
+    "children": [
+      {
+        "id": "cb5d94315db7b9c1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "985ed45531f74252",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Vorlesungen/Lernskript/02_EE1_Game_User_Research_Methoden.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "44c7004a0fff54e5",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Vorlesungen/Lernskript/02_EE1_Game_User_Research_Methoden.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "fc9a1b5723ec1576",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "d03a0177e355664b",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "576e7d2b6ea4ca66",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Vorlesungen/Lernskript/02_EE1_Game_User_Research_Methoden.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "5a1e4e874c887f58",
+  "lastOpenFiles": [
+    "Vorlesungen/Praesentation/~$EE26_group6_presentation.pptx",
+    "Vorlesungen/Praesentation/~$EE26_group6_EE2_EE6.pptx",
+    "Vorlesungen/Lernskript/01_EE0_HCI_Usability_UX.md",
+    "Vorlesungen/Lernskript/00_Uebersicht_und_Lernplan.md",
+    "Docs/Impfany/EE-Lerngraph.md"
+  ]
+}
