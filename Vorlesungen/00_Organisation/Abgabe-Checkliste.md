@@ -12,7 +12,7 @@
 **Alle Dateien mit Präfix `EE26_group6_`** (Gruppe 6)
 
 - [ ] Präsentationsfolien aller Aufgaben, PDF → `EE26_group6_presentation.pdf` (Arbeitsdatei: [Praesentation/EE26_group6_presentation.pptx](../Praesentation/EE26_group6_presentation.pptx); in PowerPoint mit Datei > Exportieren als PDF speichern)
-- [ ] Nutzerdaten, XLSX (T1 + T2) → `EE26_group6_data.xlsx`
+- [ ] Nutzerdaten, XLSX (T1 + T2) → `EE26_group6_data.xlsx` (liegt in [EE7_Studie-T2-Reflexion/EE26_group6_data.xlsx](../EE7_Studie-T2-Reflexion/EE26_group6_data.xlsx))
 - [ ] SoSci-Fragebögen, XML (tatsächlich eingesetzt: `base` = T1, `base01` = T2) → `EE26_group6_sosci.xml` (Export liegt in [SoSci/EE26_group6_sosci.xml](../EE2_Studie-T1-planen/SoSci/EE26_group6_sosci.xml))
 - [ ] Versuchsaufbau + Plan + Einwilligungen + Arbeitsverteilung, PDF → `EE26_group6_report.pdf`
 - [ ] Spielprototyp Type A (vor Verbesserung)
