@@ -1,35 +1,70 @@
 # TODO Abgabe EE26 Gruppe 6
 
-Stand: 02.12.2026. Alle Dateien brauchen das Präfix `EE26_group6_`.
+Alle Dateien brauchen das Präfix `EE26_group6_`.
 
-## Schon drin und fertig
-- [x] `EE26_group6_data.xlsx` (User data, T1 + T2)
-- [x] `EE26_group6_sosci.xml` (SoSci-Fragebögen `base` und `base01`)
-- [x] `EE26_group6_ImpfanyBuilds/EE26_group6_BuildA_ImpfanyBeta1.zip` (Type A)
-- [x] `EE26_group6_ImpfanyBuilds/EE26_group6_BuildB_ImpfanyBeta2.zip` (Type B)
+## Überblick
 
-## Präsentation
-- [ ] `EE26_group6_presentation.pptx` auf finalen Stand bringen
-- [ ] Danach als PDF exportieren → `EE26_group6_presentation.pdf`
-- [ ] PPTX aus dem Abgabeordner entfernen (gefordert ist PDF)
+| Abgabe | Datei | Status |
+|---|---|---|
+| User data | `EE26_group6_data.xlsx` | ✅ fertig |
+| SoSci-Fragebögen | `EE26_group6_sosci.xml` | ✅ fertig |
+| Prototyp A + B | `EE26_group6_ImpfanyBuilds/` | ✅ fertig |
+| Präsentation | `EE26_group6_presentation.pdf` | 🟡 nur PPTX da |
+| Report | `EE26_group6_report.pdf` | 🟡 nur T1 drin |
+| Reflexionen (4×) | fehlen | 🔴 |
+| AI declaration sheet | fehlt | 🔴 |
 
-## Report (`EE26_group6_report.pdf`)
-Aktuell nur das EE2-Dokument zu T1 (4 Seiten). Es fehlt:
-- [ ] Group work distribution sheet: wer hat was gemacht, inkl. Studie, Auswertung, EE4–6, Präsentation (Grundlage: `Docs/Abgabe/Team-roles-and-responsibilities.md`, deckt bisher nur Programmierung ab)
-- [ ] Setup + Plan für Experiment 2 (T2): Build B, Testgerät, Hypothesen H₀/H₁ (Progress Feedback, Ease of Control, Clarity of Goals), Design A gegen B (n = 10 / n = 8, in T2 nur 3 Erstspielende), Fragebogen `base01`, Tests pro Teammitglied (Grundlage: `Docs/Vorlesungen/EE7_Studie-T2-Reflexion/Aufgabe_EE7.md`)
-- [ ] T2-Hypothesen im Team bestätigen (in `Aufgabe_EE7.md` noch als Vorschlag markiert)
-- [ ] Titel anpassen (heißt noch „EE2 – Player Experience Evaluation (T1)“), Gruppenmitglieder nennen
-- [ ] Data agreements: klären, ob das leere Formular reicht oder unterschriebene Scans rein müssen; vermerken, dass es auch für T2 galt
+## 1. Präsentation
+- [ ] PPTX auf finalen Stand bringen
+- [ ] Als PDF exportieren → `EE26_group6_presentation.pdf`
+- [ ] PPTX aus dem Ordner nehmen
 
-## Fehlende Dateien
-- [ ] Individuelle Reflexion Hugo (0,5–1,5 Seiten), noch kein Entwurf
-- [ ] Individuelle Reflexion Jannis, noch kein Entwurf
-- [ ] Individuelle Reflexion Maxim (Entwurf: `Docs/Abgabe-02.12.2026/maxim-reflexion.md`)
-- [ ] Individuelle Reflexion Merlin (Entwurf, WIP: `Docs/Abgabe-02.12.2026/Persöhnliche-Reflektion-Merlin-WIP.md`)
-- [ ] AI declaration sheet (Entwürfe je Person: `Docs/Abgabe/*-ki-use.md`, `Docs/Abgabe-02.12.2026/maxim-ki-use.md`, `AI-Declaration-Merlin-WIP.md`)
+## 2. Report ergänzen
+- [ ] Titel neutral machen, Gruppenmitglieder nennen
+- [ ] Abschnitt „Experiment 2 (T2)“ schreiben (Quellen siehe Tabelle A)
+- [ ] Arbeitsverteilung als Tabelle einfügen (Quellen siehe Tabelle B)
+- [ ] Klären: reicht das leere Data Agreement oder will er unterschriebene Scans?
 
-## Aufräumen
-- [ ] `EE5/EE5_Walkthrough.pdf` und `EE6/EE6_Feedback-Systeme.pdf`: Präfix `EE26_group6_` ergänzen oder rausnehmen, falls nicht gefordert
-- [ ] Prüfen, ob SoSci-Export (Stand 30.11.2026) noch aktuell ist
+### A. Quellen für den T2-Abschnitt
+Alles aus `Docs/Vorlesungen/EE7_Studie-T2-Reflexion/Aufgabe_EE7.md`, wenn nicht anders angegeben.
+
+| Inhalt | Abschnitt dort |
+|---|---|
+| Änderungen A → B | „Was sich zwischen A und B geändert hat“ |
+| Hypothesen H1–H3 mit H₁/H₀ | „Haupthypothesen“ (noch als Vorschlag markiert, im Team bestätigen) |
+| Explorative Skalen | „Explorativ“ |
+| Design, Stichprobe (n = 10 / n = 8) | „Design“ und „T2-Daten“ |
+| Fragebogen `base01`, neue Frage DE03 | „SoSci-Fragebogen T2“ |
+| Auswertungsplan, Einschränkungen | „Auswertungsregel“ und „Messbarkeit und Grenzen“ |
+| Herleitung aus T1-Ergebnissen | `Docs/Vorlesungen/EE3_Auswertung-T1/Aufgabe_EE3.md` |
+| Ablauf und Aufgabe | wie T1, steht schon im Report |
+| Testgerät T2 | ❓ steht nirgends, selbst eintragen |
+| Tests pro Person in T2 | ❓ steht nirgends, selbst eintragen |
+
+### B. Quellen für die Arbeitsverteilung
+
+| Inhalt | Wer / Quelle |
+|---|---|
+| Programmierung je Person | `Docs/Abgabe/Team-roles-and-responsibilities.md` |
+| Tests T1 | Hugo 2, Jannis 2, Maxim 2, Merlin 6 (steht schon im Report) |
+| EE5 Decision Walkthrough | Maxim |
+| EE6 Feedback-Systeme | Hugo |
+| T2-Fragebogen angelegt | Merlin |
+| Umgesetzte Verbesserungen | Pop-ups Hugo, Shop Maxim (`Docs/Vorlesungen/EE4_Interface-Analyse/Aufgabe_EE4.md`) |
+| Commits als Beleg | Hugo 83, Maxim 45, TheZwiss 37, Wheezel 35 (`git shortlog -sn --no-merges`) |
+| EE1, EE2-Planung, EE3, EE4-Analyse, EE7-Auswertung, Präsentation | ❓ selbst eintragen |
+
+## 3. Reflexionen (je 0,5–1,5 Seiten, als PDF)
+- [ ] Hugo – noch kein Entwurf
+- [ ] Jannis – noch kein Entwurf
+- [ ] Maxim – Entwurf: `Docs/Abgabe-02.12.2026/maxim-reflexion.md`
+- [ ] Merlin – Entwurf (WIP): `Docs/Abgabe-02.12.2026/Persöhnliche-Reflektion-Merlin-WIP.md`
+
+## 4. AI declaration sheet
+- [ ] Aus den Entwürfen ein PDF machen: `Docs/Abgabe/*-ki-use.md`, `Docs/Abgabe-02.12.2026/maxim-ki-use.md`, `AI-Declaration-Merlin-WIP.md`
+
+## 5. Aufräumen
+- [ ] `EE5/EE5_Walkthrough.pdf` und `EE6/EE6_Feedback-Systeme.pdf`: Präfix ergänzen oder rausnehmen
+- [ ] Prüfen, ob der SoSci-Export vom 30.11. noch aktuell ist
 - [ ] Ggf. alles zippen → `EE26_group6_submission.zip`
 - [ ] Diese `TODO.md` löschen
