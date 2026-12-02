@@ -13,10 +13,10 @@
             "state": {
               "type": "image",
               "state": {
-                "file": "Vorlesungen/EE4_Interface-Analyse/Aufgabe_EE4.png"
+                "file": "Vorlesungen/EE7_Studie-T2-Reflexion/Aufgabe_EE7.png"
               },
               "icon": "lucide-image",
-              "title": "Aufgabe_EE4"
+              "title": "Aufgabe_EE7"
             }
           }
         ]
@@ -188,24 +188,51 @@
   },
   "active": "2f1f96e1a569f906",
   "lastOpenFiles": [
-    "Docs/Big Abgabe/Reflektionen",
-    "Docs/Big Abgabe/Neuer Ordner",
-    "Docs/Big Abgabe/EE2.pdf",
-    "Docs/Big Abgabe/EE6_Feedback-Systeme.pdf",
-    "Vorlesungen/EE2_Studie-T1-planen/~$2-Einwilligung-Fotoaufnahmen.docx",
-    "Docs/Big Abgabe/EE2_Gesamtdokument.pdf",
+    "Docs/Big Abgabe/maxim-reflexion.pdf",
+    "Docs/Big Abgabe/maxim-ki-use.pdf",
     "Docs/Big Abgabe",
-    "Docs/Neuer Ordner",
+    "Docs/EE26_group6_submission/TODO.md",
+    "Docs/EE26_group6_submission/EE26_group6_report.pdf",
+    "Docs/EE26_group6_submission/EE2.pdf",
+    "Docs/EE26_group6_submission/~$EE26_group6_presentation.pptx",
+    "Docs/EE26_group6_submission/EE26_group6_presentation.pptx",
+    "Docs/Vorlesungen/Quiz/Quizfragen.md",
+    "Docs/Vorlesungen/Quiz/EE_WS26_QuizFragen_Week1.pdf",
+    "Docs/Vorlesungen/Quiz",
+    "Docs/Vorlesungen/Praesentation/Schrift/ImpfanyPixel.ttf",
+    "Docs/Vorlesungen/Praesentation/Bilder/Ziegenmaske_pixel_v2_16x.png",
+    "Docs/Vorlesungen/Praesentation/Bilder/Ziegenmaske_pixel_16x.png",
+    "Docs/Vorlesungen/Praesentation/Bilder/Ziegenmaske_gross_4x.png",
+    "Docs/Vorlesungen/Praesentation/Bilder/EE7_Hypothesen_Folie.png",
+    "Docs/Vorlesungen/Praesentation/Bilder/EE7_A-vs-B_Boxplots_Folie.png",
+    "Docs/Vorlesungen/Praesentation/Bilder/EE3_T1_Boxplots_Folie.png",
+    "Docs/Vorlesungen/Praesentation/Bilder/EE7_A-vs-B_alle-Skalen_Folie.png",
+    "Docs/Vorlesungen/Praesentation/~$EE26_group6_EE2_EE6.pptx",
+    "Docs/Vorlesungen/Lernskript/img/ee5/folie18.png",
+    "Docs/Vorlesungen/Lernskript/img/ee5/folie11.png",
+    "Docs/Vorlesungen/Lernskript/img/ee5/folie10.png",
+    "Docs/Vorlesungen/Lernskript/07_EE6_Feedback_Reward_Systems.md",
+    "Docs/Vorlesungen/Lernskript/06_EE5_Decisions_Information_Balancing.md",
+    "Docs/Vorlesungen/Lernskript/05_EE4_Understanding_the_User.md",
+    "Docs/Vorlesungen/Lernskript/04_EE3_Datenanalyse_Statistik.md",
+    "Docs/Vorlesungen/Lernskript/03_EE2_Game_Experience_Experimente.md",
+    "Docs/Vorlesungen/Lernskript/02_EE1_Game_User_Research_Methoden.md",
+    "Docs/Vorlesungen/Lernskript/01_EE0_HCI_Usability_UX.md",
+    "Docs/Vorlesungen/Lernskript/00_Uebersicht_und_Lernplan.md",
+    "Docs/Vorlesungen/EE7_Studie-T2-Reflexion/Aufgabe_EE7.md",
+    "Docs/Vorlesungen/EE6_Feedback-Systeme/Aufgabe_EE6.md",
+    "Docs/Vorlesungen/EE3_Auswertung-T1/Aufgabe_EE3.md",
+    "Docs/Vorlesungen/EE5_Decision-Walkthrough/Aufgabe_EE5.md",
+    "Docs/Vorlesungen/EE4_Interface-Analyse/Aufgabe_EE4.md",
+    "Docs/Vorlesungen/EE2_Studie-T1-planen/EE2_Testdurchfuehrung.md",
+    "Docs/Vorlesungen/EE2_Studie-T1-planen/Aufgabe_EE2.md",
+    "Docs/Vorlesungen/EE1_Beobachtung-Offene-Fragen/Aufgabe_EE1.md",
+    "Docs/Vorlesungen/00_Organisation/Abgabe-Checkliste.md",
+    "Docs/Abgabe-02.12.2026/Persöhnliche-Reflektion-Merlin-WIP.md",
+    "Docs/Abgabe-02.12.2026/maxim-reflexion.md",
+    "Docs/Abgabe-02.12.2026/maxim-ki-use.md",
+    "Docs/Abgabe-02.12.2026/AI-Declaration-Merlin-WIP.md",
     "Docs/Abgabe-02.11.2026/Persöhnliche-Reflektion-Merlin-WIP.md",
-    "Docs/Abgabe-02.11.2026/AI-Declaration-Merlin-WIP.md",
-    "Docs/Abgabe-02.11.2026",
-    "Vorlesungen/EE7_Studie-T2-Reflexion/Aufgabe_EE7.png",
-    "Vorlesungen/EE7_Studie-T2-Reflexion/Aufgabe_EE7.md",
-    "Vorlesungen/Lernskript/02_EE1_Game_User_Research_Methoden.md",
-    "Vorlesungen/Praesentation/~$EE26_group6_presentation.pptx",
-    "Vorlesungen/Praesentation/~$EE26_group6_EE2_EE6.pptx",
-    "Vorlesungen/Lernskript/01_EE0_HCI_Usability_UX.md",
-    "Vorlesungen/Lernskript/00_Uebersicht_und_Lernplan.md",
-    "Docs/Impfany/EE-Lerngraph.md"
+    "Docs/Abgabe-02.11.2026/AI-Declaration-Merlin-WIP.md"
   ]
 }
