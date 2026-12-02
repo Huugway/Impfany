@@ -11,14 +11,12 @@
             "id": "5a1e4e874c887f58",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "Vorlesungen/Lernskript/02_EE1_Game_User_Research_Methoden.md",
-                "mode": "preview",
-                "source": false
+                "file": "Vorlesungen/EE4_Interface-Analyse/Aufgabe_EE4.png"
               },
-              "icon": "lucide-file",
-              "title": "02_EE1_Game_User_Research_Methoden"
+              "icon": "lucide-image",
+              "title": "Aufgabe_EE4"
             }
           }
         ]
@@ -188,8 +186,22 @@
       "bases:Create new base": false
     }
   },
-  "active": "5a1e4e874c887f58",
+  "active": "2f1f96e1a569f906",
   "lastOpenFiles": [
+    "Docs/Big Abgabe/Reflektionen",
+    "Docs/Big Abgabe/Neuer Ordner",
+    "Docs/Big Abgabe/EE2.pdf",
+    "Docs/Big Abgabe/EE6_Feedback-Systeme.pdf",
+    "Vorlesungen/EE2_Studie-T1-planen/~$2-Einwilligung-Fotoaufnahmen.docx",
+    "Docs/Big Abgabe/EE2_Gesamtdokument.pdf",
+    "Docs/Big Abgabe",
+    "Docs/Neuer Ordner",
+    "Docs/Abgabe-02.11.2026/Persöhnliche-Reflektion-Merlin-WIP.md",
+    "Docs/Abgabe-02.11.2026/AI-Declaration-Merlin-WIP.md",
+    "Docs/Abgabe-02.11.2026",
+    "Vorlesungen/EE7_Studie-T2-Reflexion/Aufgabe_EE7.png",
+    "Vorlesungen/EE7_Studie-T2-Reflexion/Aufgabe_EE7.md",
+    "Vorlesungen/Lernskript/02_EE1_Game_User_Research_Methoden.md",
     "Vorlesungen/Praesentation/~$EE26_group6_presentation.pptx",
     "Vorlesungen/Praesentation/~$EE26_group6_EE2_EE6.pptx",
     "Vorlesungen/Lernskript/01_EE0_HCI_Usability_UX.md",
