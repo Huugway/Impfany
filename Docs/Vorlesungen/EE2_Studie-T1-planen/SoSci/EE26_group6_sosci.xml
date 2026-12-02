@@ -1,0 +1,1091 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE surveyProject SYSTEM "https://www.soscisurvey.de/templates/doctype.survey.dtd">
+<surveyProject version="2.5" timestamp="2026-11-30 13:29:51" program="oFb" progversion="4.0.03 1426">
+<title>EE2 – Spielerlebnis in Impfany</title>
+<description />
+<attributes.specific program="ofb">
+<attr id="language">ger</attr>
+</attributes.specific>
+<section>
+<title>PXI</title>
+<attributes.specific program="ofb">
+<attr id="id">PX</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+<question>
+<description>P-Meaning 1</description>
+<class>polar</class>
+<title>Playing the game was meaningful to me.</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+<attr id="scale.display">extrema</attr>
+<attr id="displayNumbering">asym</attr>
+<attr id="scale.niveau">7</attr>
+<attr id="restrictions.answered">yes</attr>
+<attr id="input.numbering">item</attr>
+</attributes.specific>
+<item>
+<text>Strongly agree</text>
+<suffix>Strongly disagree</suffix>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>P-Meaning 2</description>
+<class>polar</class>
+<title>The game felt relevant to me.</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+<attr id="scale.display">extrema</attr>
+<attr id="displayNumbering">asym</attr>
+<attr id="scale.niveau">7</attr>
+<attr id="restrictions.answered">yes</attr>
+<attr id="input.numbering">item</attr>
+</attributes.specific>
+<item>
+<text>Strongly agree</text>
+<suffix>Strongly disagree</suffix>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>P-Meaning 3</description>
+<class>polar</class>
+<title>Playing this game was valuable to me.</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+<attr id="scale.display">extrema</attr>
+<attr id="displayNumbering">asym</attr>
+<attr id="scale.niveau">7</attr>
+<attr id="restrictions.answered">yes</attr>
+<attr id="input.numbering">item</attr>
+</attributes.specific>
+<item>
+<text>Strongly agree</text>
+<suffix>Strongly disagree</suffix>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>P-Mastery 1</description>
+<class>polar</class>
+<title>I felt I was good at playing this game.</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">4</attr>
+<attr id="pos">4</attr>
+<attr id="scale.display">extrema</attr>
+<attr id="displayNumbering">asym</attr>
+<attr id="scale.niveau">7</attr>
+<attr id="restrictions.answered">yes</attr>
+<attr id="input.numbering">item</attr>
+</attributes.specific>
+<item>
+<text>Strongly agree</text>
+<suffix>Strongly disagree</suffix>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>P-Mastery 2</description>
+<class>polar</class>
+<title>I felt capable while playing the game.</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">5</attr>
+<attr id="pos">5</attr>
+<attr id="scale.display">extrema</attr>
+<attr id="displayNumbering">asym</attr>
+<attr id="scale.niveau">7</attr>
+<attr id="restrictions.answered">yes</attr>
+<attr id="input.numbering">item</attr>
+</attributes.specific>
+<item>
+<text>Strongly agree</text>
+<suffix>Strongly disagree</suffix>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>P-Mastery 3</description>
+<class>polar</class>
+<title>I felt a sense of mastery playing this game.</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">6</attr>
+<attr id="pos">6</attr>
+<attr id="scale.display">extrema</attr>
+<attr id="displayNumbering">asym</attr>
+<attr id="scale.niveau">7</attr>
+<attr id="restrictions.answered">yes</attr>
+<attr id="input.numbering">item</attr>
+</attributes.specific>
+<item>
+<text>Strongly agree</text>
+<suffix>Strongly disagree</suffix>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>P-Immersion 1</description>
+<class>polar</class>
+<title>I was no longer aware of my surroundings while I was playing.</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">7</attr>
+<attr id="pos">7</attr>
+<attr id="scale.display">extrema</attr>
+<attr id="displayNumbering">asym</attr>
+<attr id="scale.niveau">7</attr>
+<attr id="restrictions.answered">yes</attr>
+<attr id="input.numbering">item</attr>
+</attributes.specific>
+<item>
+<text>Strongly agree</text>
+<suffix>Strongly disagree</suffix>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>P-Immersion 2</description>
+<class>polar</class>
+<title>I was immersed in the game.</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">8</attr>
+<attr id="pos">8</attr>
+<attr id="scale.display">extrema</attr>
+<attr id="displayNumbering">asym</attr>
+<attr id="scale.niveau">7</attr>
+<attr id="restrictions.answered">yes</attr>
+<attr id="input.numbering">item</attr>
+</attributes.specific>
+<item>
+<text>Strongly agree</text>
+<suffix>Strongly disagree</suffix>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>P-Immersion 3</description>
+<class>polar</class>
+<title>I was fully focused on the game.</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">9</attr>
+<attr id="pos">9</attr>
+<attr id="scale.display">extrema</attr>
+<attr id="displayNumbering">asym</attr>
+<attr id="scale.niveau">7</attr>
+<attr id="restrictions.answered">yes</attr>
+<attr id="input.numbering">item</attr>
+</attributes.specific>
+<item>
+<text>Strongly agree</text>
+<suffix>Strongly disagree</suffix>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>P-Autonomy 1</description>
+<class>polar</class>
+<title>I felt free to play the game in my own way.</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">10</attr>
+<attr id="pos">10</attr>
+<attr id="scale.display">extrema</attr>
+<attr id="displayNumbering">asym</attr>
+<attr id="scale.niveau">7</attr>
+<attr id="restrictions.answered">yes</attr>
+<attr id="input.numbering">item</attr>
+</attributes.specific>
+<item>
+<text>Strongly agree</text>
+<suffix>Strongly disagree</suffix>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>P-Autonomy 2</description>
+<class>polar</class>
+<title>I felt like I had choices regarding how I wanted to play this game.</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">11</attr>
+<attr id="pos">11</attr>
+<attr id="scale.display">extrema</attr>
+<attr id="displayNumbering">asym</attr>
+<attr id="scale.niveau">7</attr>
+<attr id="restrictions.answered">yes</attr>
+<attr id="input.numbering">item</attr>
+</attributes.specific>
+<item>
+<text>Strongly agree</text>
+<suffix>Strongly disagree</suffix>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>P-Autonomy 3</description>
+<class>polar</class>
+<title>I felt a sense of freedom about how I wanted to play this game.</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">12</attr>
+<attr id="pos">12</attr>
+<attr id="scale.display">extrema</attr>
+<attr id="displayNumbering">asym</attr>
+<attr id="scale.niveau">7</attr>
+<attr id="restrictions.answered">yes</attr>
+<attr id="input.numbering">item</attr>
+</attributes.specific>
+<item>
+<text>Strongly agree</text>
+<suffix>Strongly disagree</suffix>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>P-Curiosity 1</description>
+<class>polar</class>
+<title>I wanted to explore how the game evolved.</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">13</attr>
+<attr id="pos">13</attr>
+<attr id="scale.display">extrema</attr>
+<attr id="displayNumbering">asym</attr>
+<attr id="scale.niveau">7</attr>
+<attr id="restrictions.answered">yes</attr>
+<attr id="input.numbering">item</attr>
+</attributes.specific>
+<item>
+<text>Strongly agree</text>
+<suffix>Strongly disagree</suffix>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>P-Curiosity 2</description>
+<class>polar</class>
+<title>I wanted to find out how the game progressed.</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">14</attr>
+<attr id="pos">14</attr>
+<attr id="scale.display">extrema</attr>
+<attr id="displayNumbering">asym</attr>
+<attr id="scale.niveau">7</attr>
+<attr id="restrictions.answered">yes</attr>
+<attr id="input.numbering">item</attr>
+</attributes.specific>
+<item>
+<text>Strongly agree</text>
+<suffix>Strongly disagree</suffix>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>P-Curiosity 3</description>
+<class>polar</class>
+<title>I felt eager to discover how the game continued.</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">15</attr>
+<attr id="pos">15</attr>
+<attr id="scale.display">extrema</attr>
+<attr id="displayNumbering">asym</attr>
+<attr id="scale.niveau">7</attr>
+<attr id="restrictions.answered">yes</attr>
+<attr id="input.numbering">item</attr>
+</attributes.specific>
+<item>
+<text>Strongly agree</text>
+<suffix>Strongly disagree</suffix>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>F-Ease of Control 1</description>
+<class>polar</class>
+<title>It was easy to know how to perform actions in the game.</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">16</attr>
+<attr id="pos">16</attr>
+<attr id="scale.display">extrema</attr>
+<attr id="displayNumbering">asym</attr>
+<attr id="scale.niveau">7</attr>
+<attr id="restrictions.answered">yes</attr>
+<attr id="input.numbering">item</attr>
+</attributes.specific>
+<item>
+<text>Strongly agree</text>
+<suffix>Strongly disagree</suffix>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>F-Ease of Control 2</description>
+<class>polar</class>
+<title>The actions to control the game were clear to me.</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">17</attr>
+<attr id="pos">17</attr>
+<attr id="scale.display">extrema</attr>
+<attr id="displayNumbering">asym</attr>
+<attr id="scale.niveau">7</attr>
+<attr id="restrictions.answered">yes</attr>
+<attr id="input.numbering">item</attr>
+</attributes.specific>
+<item>
+<text>Strongly agree</text>
+<suffix>Strongly disagree</suffix>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>F-Ease of Control 3</description>
+<class>polar</class>
+<title>I thought the game was easy to control.</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">18</attr>
+<attr id="pos">18</attr>
+<attr id="scale.display">extrema</attr>
+<attr id="displayNumbering">asym</attr>
+<attr id="scale.niveau">7</attr>
+<attr id="restrictions.answered">yes</attr>
+<attr id="input.numbering">item</attr>
+</attributes.specific>
+<item>
+<text>Strongly agree</text>
+<suffix>Strongly disagree</suffix>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>F-Challenge 1</description>
+<class>polar</class>
+<title>The game was not too easy and not too hard to play.</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">19</attr>
+<attr id="pos">19</attr>
+<attr id="scale.display">extrema</attr>
+<attr id="displayNumbering">asym</attr>
+<attr id="scale.niveau">7</attr>
+<attr id="restrictions.answered">yes</attr>
+<attr id="input.numbering">item</attr>
+</attributes.specific>
+<item>
+<text>Strongly agree</text>
+<suffix>Strongly disagree</suffix>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>F-Challenge 2</description>
+<class>polar</class>
+<title>The game was challenging but not too challenging.</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">20</attr>
+<attr id="pos">20</attr>
+<attr id="scale.display">extrema</attr>
+<attr id="displayNumbering">asym</attr>
+<attr id="scale.niveau">7</attr>
+<attr id="restrictions.answered">yes</attr>
+<attr id="input.numbering">item</attr>
+</attributes.specific>
+<item>
+<text>Strongly agree</text>
+<suffix>Strongly disagree</suffix>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>F-Challenge 3</description>
+<class>polar</class>
+<title>The challenges in the game were at the right level of difficulty for me.</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">21</attr>
+<attr id="pos">21</attr>
+<attr id="scale.display">extrema</attr>
+<attr id="displayNumbering">asym</attr>
+<attr id="scale.niveau">7</attr>
+<attr id="restrictions.answered">yes</attr>
+<attr id="input.numbering">item</attr>
+</attributes.specific>
+<item>
+<text>Strongly agree</text>
+<suffix>Strongly disagree</suffix>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>F-Progress Feedback 1</description>
+<class>polar</class>
+<title>The game informed me of my progress in the game.</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">22</attr>
+<attr id="pos">22</attr>
+<attr id="scale.display">extrema</attr>
+<attr id="displayNumbering">asym</attr>
+<attr id="scale.niveau">7</attr>
+<attr id="restrictions.answered">yes</attr>
+<attr id="input.numbering">item</attr>
+</attributes.specific>
+<item>
+<text>Strongly agree</text>
+<suffix>Strongly disagree</suffix>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>F-Progress Feedback 2</description>
+<class>polar</class>
+<title>I could easily assess how I was performing in the game.</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">23</attr>
+<attr id="pos">23</attr>
+<attr id="scale.display">extrema</attr>
+<attr id="displayNumbering">asym</attr>
+<attr id="scale.niveau">7</attr>
+<attr id="restrictions.answered">yes</attr>
+<attr id="input.numbering">item</attr>
+</attributes.specific>
+<item>
+<text>Strongly agree</text>
+<suffix>Strongly disagree</suffix>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>F-Progress Feedback 3</description>
+<class>polar</class>
+<title>The game gave clear feedback on my progress towards the goals.</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">24</attr>
+<attr id="pos">24</attr>
+<attr id="scale.display">extrema</attr>
+<attr id="displayNumbering">asym</attr>
+<attr id="scale.niveau">7</attr>
+<attr id="restrictions.answered">yes</attr>
+<attr id="input.numbering">item</attr>
+</attributes.specific>
+<item>
+<text>Strongly agree</text>
+<suffix>Strongly disagree</suffix>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>F-Audiovisual Appeal 1</description>
+<class>polar</class>
+<title>I enjoyed the way the game was styled.</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">25</attr>
+<attr id="pos">25</attr>
+<attr id="scale.display">extrema</attr>
+<attr id="displayNumbering">asym</attr>
+<attr id="scale.niveau">7</attr>
+<attr id="restrictions.answered">yes</attr>
+<attr id="input.numbering">item</attr>
+</attributes.specific>
+<item>
+<text>Strongly agree</text>
+<suffix>Strongly disagree</suffix>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>F-Audiovisual Appeal 2</description>
+<class>polar</class>
+<title>I liked the look and feel of the game.</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">26</attr>
+<attr id="pos">26</attr>
+<attr id="scale.display">extrema</attr>
+<attr id="displayNumbering">asym</attr>
+<attr id="scale.niveau">7</attr>
+<attr id="restrictions.answered">yes</attr>
+<attr id="input.numbering">item</attr>
+</attributes.specific>
+<item>
+<text>Strongly agree</text>
+<suffix>Strongly disagree</suffix>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>F-Audiovisual Appeal 3</description>
+<class>polar</class>
+<title>I appreciated the aesthetics of the game.</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">27</attr>
+<attr id="pos">27</attr>
+<attr id="scale.display">extrema</attr>
+<attr id="displayNumbering">asym</attr>
+<attr id="scale.niveau">7</attr>
+<attr id="restrictions.answered">yes</attr>
+<attr id="input.numbering">item</attr>
+</attributes.specific>
+<item>
+<text>Strongly agree</text>
+<suffix>Strongly disagree</suffix>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>F-Clarity of Goals 1</description>
+<class>polar</class>
+<title>I grasped the overall goal of the game.</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">28</attr>
+<attr id="pos">28</attr>
+<attr id="scale.display">extrema</attr>
+<attr id="displayNumbering">asym</attr>
+<attr id="scale.niveau">7</attr>
+<attr id="restrictions.answered">yes</attr>
+<attr id="input.numbering">item</attr>
+</attributes.specific>
+<item>
+<text>Strongly agree</text>
+<suffix>Strongly disagree</suffix>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>F-Clarity of Goals 2</description>
+<class>polar</class>
+<title>The goals of the game were clear to me.</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">29</attr>
+<attr id="pos">29</attr>
+<attr id="scale.display">extrema</attr>
+<attr id="displayNumbering">asym</attr>
+<attr id="scale.niveau">7</attr>
+<attr id="restrictions.answered">yes</attr>
+<attr id="input.numbering">item</attr>
+</attributes.specific>
+<item>
+<text>Strongly agree</text>
+<suffix>Strongly disagree</suffix>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>F-Clarity of Goals 3</description>
+<class>polar</class>
+<title>I understood the objectives of the game.</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">30</attr>
+<attr id="pos">30</attr>
+<attr id="scale.display">extrema</attr>
+<attr id="displayNumbering">asym</attr>
+<attr id="scale.niveau">7</attr>
+<attr id="restrictions.answered">yes</attr>
+<attr id="input.numbering">item</attr>
+</attributes.specific>
+<item>
+<text>Strongly agree</text>
+<suffix>Strongly disagree</suffix>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>Enjoyment 1</description>
+<class>polar</class>
+<title>I liked playing the game</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">31</attr>
+<attr id="pos">31</attr>
+<attr id="scale.display">extrema</attr>
+<attr id="displayNumbering">asym</attr>
+<attr id="scale.niveau">7</attr>
+<attr id="restrictions.answered">yes</attr>
+<attr id="input.numbering">item</attr>
+</attributes.specific>
+<item>
+<text>Strongly agree</text>
+<suffix>Strongly disagree</suffix>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>Enjoyment 2</description>
+<class>polar</class>
+<title>The game was entertaining</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">32</attr>
+<attr id="pos">32</attr>
+<attr id="scale.display">extrema</attr>
+<attr id="displayNumbering">asym</attr>
+<attr id="scale.niveau">7</attr>
+<attr id="restrictions.answered">yes</attr>
+<attr id="input.numbering">item</attr>
+</attributes.specific>
+<item>
+<text>Strongly agree</text>
+<suffix>Strongly disagree</suffix>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>Enjoyment 3</description>
+<class>polar</class>
+<title>I had a good time playing this game</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">33</attr>
+<attr id="pos">33</attr>
+<attr id="scale.display">extrema</attr>
+<attr id="displayNumbering">asym</attr>
+<attr id="scale.niveau">7</attr>
+<attr id="restrictions.answered">yes</attr>
+<attr id="input.numbering">item</attr>
+</attributes.specific>
+<item>
+<text>Strongly agree</text>
+<suffix>Strongly disagree</suffix>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+</question>
+</section>
+<section>
+<title>Demografie</title>
+<attributes.specific program="ofb">
+<attr id="id">DE</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+<question>
+<description>Altersgruppe</description>
+<class>select</class>
+<title>Zu welcher Altersgruppe gehören Sie?</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+<item>
+<text>18–24 Jahre</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>25–34 Jahre</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+<item>
+<text>35 Jahre oder älter</text>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Keine Angabe</text>
+<attributes.specific program="ofb">
+<attr id="id">4</attr>
+<attr id="pos">4</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>Erfahrung mit Actionspielen</description>
+<class>select</class>
+<title>Wie häufig spielen Sie Action-Videospiele?</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+<item>
+<text>Nie</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Seltener als einmal pro Monat</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Ein- bis dreimal pro Monat</text>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Ein- bis zweimal pro Woche</text>
+<attributes.specific program="ofb">
+<attr id="id">4</attr>
+<attr id="pos">4</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Dreimal pro Woche oder häufiger</text>
+<attributes.specific program="ofb">
+<attr id="id">5</attr>
+<attr id="pos">5</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Keine Angabe</text>
+<attributes.specific program="ofb">
+<attr id="id">6</attr>
+<attr id="pos">6</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>Impfany vorher gespielt</description>
+<class>select</class>
+<title>Haben Sie Impfany vor dem heutigen Test schon einmal gespielt?</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Nein, heute zum ersten Mal</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Ja, schon einmal (z. B. bei einem früheren Playtest)</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+</question>
+</section>
+<layoutTexts>
+<layoutText id="default.imprint"><txt lng="ger"><![CDATA[<a href="mailto:thezwiss@gmail.com">Jannis Braun</a>, 
+TH Köln – 2026]]></txt></layoutText>
+</layoutTexts>
+<questionnaire>
+<title>Fragebogen</title>
+<attributes.specific program="ofb">
+<attr id="id">base</attr>
+<attr id="content">&lt;?xml version=&quot;1.0&quot;?&gt;
+&lt;questionnaire&gt;
+
+&lt;!-- Seite 1 --&gt;
+&lt;page intID=&quot;1&quot;&gt;
+&lt;php intID=&quot;2&quot;&gt;&lt;![CDATA[
+html(&#039;&lt;h1&gt;Spielerlebnis in Impfany&lt;/h1&gt;&lt;p&gt;Vielen Dank, dass Sie Impfany getestet haben. Wir untersuchen das Spielerlebnis im Rahmen des Kurses Experience Engineering an der TH Köln. Bitte beziehen Sie Ihre Antworten auf die gerade gespielte Runde. Die Aussagen zum Spielerlebnis sind auf Englisch.&lt;/p&gt;&lt;p&gt;Die Befragung ist freiwillig. Bitte geben Sie keine Namen oder Kontaktdaten an.&lt;/p&gt;&#039;);
+]]&gt;&lt;/php&gt;
+&lt;question id=&quot;DE01&quot; intID=&quot;3&quot; /&gt;
+&lt;question id=&quot;DE02&quot; intID=&quot;4&quot; /&gt;
+&lt;/page&gt;
+
+
+&lt;!-- Seite 2 --&gt;
+&lt;page intID=&quot;5&quot;&gt;
+&lt;php intID=&quot;6&quot;&gt;&lt;![CDATA[
+html(&#039;&lt;h1&gt;Spielerlebnis&lt;/h1&gt;&lt;p&gt;Denken Sie an Ihre gerade gespielte Runde. Geben Sie für jede Aussage an, wie sehr Sie ihr zustimmen. Ähnlich klingende Aussagen sind beabsichtigt.&lt;/p&gt;&#039;);
+
+if (!isset($pxiFragen)) {
+    $pxiFragen = [
+        &#039;PX01&#039;, &#039;PX02&#039;, &#039;PX03&#039;, &#039;PX04&#039;, &#039;PX05&#039;, &#039;PX06&#039;, &#039;PX07&#039;, &#039;PX08&#039;, &#039;PX09&#039;, &#039;PX10&#039;,
+        &#039;PX11&#039;, &#039;PX12&#039;, &#039;PX13&#039;, &#039;PX14&#039;, &#039;PX15&#039;, &#039;PX16&#039;, &#039;PX17&#039;, &#039;PX18&#039;, &#039;PX19&#039;, &#039;PX20&#039;,
+        &#039;PX21&#039;, &#039;PX22&#039;, &#039;PX23&#039;, &#039;PX24&#039;, &#039;PX25&#039;, &#039;PX26&#039;, &#039;PX27&#039;, &#039;PX28&#039;, &#039;PX29&#039;, &#039;PX30&#039;
+    ];
+    shuffle($pxiFragen);
+    registerVariable($pxiFragen);
+}
+foreach ($pxiFragen as $kennung) {
+    question($kennung);
+}
+]]&gt;&lt;/php&gt;
+&lt;/page&gt;
+
+
+&lt;!-- Seite 3 --&gt;
+&lt;page intID=&quot;7&quot;&gt;
+&lt;php intID=&quot;8&quot;&gt;&lt;![CDATA[
+html(&#039;&lt;h1&gt;Spielspaß&lt;/h1&gt;&lt;p&gt;Zum Abschluss folgen drei Aussagen zum Spaß beim Spielen.&lt;/p&gt;&#039;);
+]]&gt;&lt;/php&gt;
+&lt;question id=&quot;PX31&quot; intID=&quot;9&quot; /&gt;
+&lt;question id=&quot;PX32&quot; intID=&quot;10&quot; /&gt;
+&lt;question id=&quot;PX33&quot; intID=&quot;11&quot; /&gt;
+&lt;/page&gt;
+
+
+&lt;/questionnaire&gt;</attr>
+<attr id="goodbye">
+<![CDATA[=== Vielen Dank für Ihre Teilnahme! ===
+
+Ihre Antworten helfen uns, Impfany weiterzuentwickeln. Sie können dieses Fenster jetzt schließen.]]>
+</attr>
+<attr id="selection">1</attr>
+</attributes.specific>
+</questionnaire>
+<questionnaire>
+<title>T2 – Prototyp B (nach EE4–6)</title>
+<attributes.specific program="ofb">
+<attr id="id">base01</attr>
+<attr id="content">&lt;?xml version=&quot;1.0&quot;?&gt;
+&lt;questionnaire&gt;
+
+&lt;!-- Seite 1 --&gt;
+&lt;page intID=&quot;1&quot;&gt;
+&lt;php intID=&quot;2&quot;&gt;&lt;![CDATA[
+html(&#039;&lt;h1&gt;Spielerlebnis in Impfany&lt;/h1&gt;&lt;p&gt;Vielen Dank, dass Sie Impfany getestet haben. Wir untersuchen das Spielerlebnis im Rahmen des Kurses Experience Engineering an der TH Köln. Bitte beziehen Sie Ihre Antworten auf die gerade gespielte Runde. Die Aussagen zum Spielerlebnis sind auf Englisch.&lt;/p&gt;&lt;p&gt;Die Befragung ist freiwillig. Bitte geben Sie keine Namen oder Kontaktdaten an.&lt;/p&gt;&#039;);
+]]&gt;&lt;/php&gt;
+&lt;question id=&quot;DE01&quot; intID=&quot;3&quot; /&gt;
+&lt;question id=&quot;DE02&quot; intID=&quot;4&quot; /&gt;
+&lt;question id=&quot;DE03&quot; intID=&quot;13&quot; /&gt;
+&lt;/page&gt;
+
+
+&lt;!-- Seite 2 --&gt;
+&lt;page intID=&quot;5&quot;&gt;
+&lt;php intID=&quot;6&quot;&gt;&lt;![CDATA[
+html(&#039;&lt;h1&gt;Spielerlebnis&lt;/h1&gt;&lt;p&gt;Denken Sie an Ihre gerade gespielte Runde. Geben Sie für jede Aussage an, wie sehr Sie ihr zustimmen. Ähnlich klingende Aussagen sind beabsichtigt.&lt;/p&gt;&#039;);
+
+if (!isset($pxiFragen)) {
+    $pxiFragen = [
+        &#039;PX01&#039;, &#039;PX02&#039;, &#039;PX03&#039;, &#039;PX04&#039;, &#039;PX05&#039;, &#039;PX06&#039;, &#039;PX07&#039;, &#039;PX08&#039;, &#039;PX09&#039;, &#039;PX10&#039;,
+        &#039;PX11&#039;, &#039;PX12&#039;, &#039;PX13&#039;, &#039;PX14&#039;, &#039;PX15&#039;, &#039;PX16&#039;, &#039;PX17&#039;, &#039;PX18&#039;, &#039;PX19&#039;, &#039;PX20&#039;,
+        &#039;PX21&#039;, &#039;PX22&#039;, &#039;PX23&#039;, &#039;PX24&#039;, &#039;PX25&#039;, &#039;PX26&#039;, &#039;PX27&#039;, &#039;PX28&#039;, &#039;PX29&#039;, &#039;PX30&#039;
+    ];
+    shuffle($pxiFragen);
+    registerVariable($pxiFragen);
+}
+foreach ($pxiFragen as $kennung) {
+    question($kennung);
+}
+]]&gt;&lt;/php&gt;
+&lt;/page&gt;
+
+
+&lt;!-- Seite 3 --&gt;
+&lt;page intID=&quot;7&quot;&gt;
+&lt;php intID=&quot;8&quot;&gt;&lt;![CDATA[
+html(&#039;&lt;h1&gt;Spielspaß&lt;/h1&gt;&lt;p&gt;Zum Abschluss folgen drei Aussagen zum Spaß beim Spielen.&lt;/p&gt;&#039;);
+]]&gt;&lt;/php&gt;
+&lt;question id=&quot;PX31&quot; intID=&quot;9&quot; /&gt;
+&lt;question id=&quot;PX32&quot; intID=&quot;10&quot; /&gt;
+&lt;question id=&quot;PX33&quot; intID=&quot;11&quot; /&gt;
+&lt;/page&gt;
+
+
+&lt;/questionnaire&gt;</attr>
+<attr id="goodbye">
+<![CDATA[=== Vielen Dank für Ihre Teilnahme! ===
+
+Ihre Antworten helfen uns, Impfany weiterzuentwickeln. Sie können dieses Fenster jetzt schließen.]]>
+</attr>
+<attr id="selection">1</attr>
+<attr id="probePreset">no</attr>
+</attributes.specific>
+</questionnaire>
+</surveyProject>
