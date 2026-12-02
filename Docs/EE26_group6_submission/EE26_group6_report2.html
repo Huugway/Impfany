@@ -46,10 +46,10 @@ die erhobenen Daten in <i>EE26_group6_data.xlsx</i>, die Fragebögen in <i>EE26_
   <tr><th style="width:24%"></th><th style="width:38%">Experiment 1 (T1)</th><th style="width:38%">Experiment 2 (T2)</th></tr>
   <tr><td class="k">Kursaufgabe</td><td>EE2 und EE3</td><td>EE7</td></tr>
   <tr><td class="k">Getesteter Build</td><td>Build A, <i>ImpfanyBetaBuild1</i>, vor den Verbesserungen</td><td>Build B, <i>ImpfanyBeta2</i>, nach den Verbesserungen aus EE4 bis EE6</td></tr>
-  <tr><td class="k">Zweck</td><td>Bedienbarkeit des ersten Prototyps einordnen</td><td>Build B mit Build A vergleichen</td></tr>
+  <tr><td class="k">Zweck</td><td>Bedienbarkeit des ersten Prototyps einordnen</td><td>Prüfen, ob die Änderungen aus EE4 bis EE6 Usability und Spielerleben verbessern</td></tr>
   <tr><td class="k">Fragebogen</td><td>PXI (30 Items) plus Enjoyment (3 Items), SoSci-Fragebogen <i>base</i></td><td>Dieselben Items, SoSci-Fragebogen <i>base01</i>, zusätzlich eine Frage zur Vorerfahrung</td></tr>
   <tr><td class="k">Testgerät</td><td colspan="2">Windows-Laptops mit Tastatur und Maus, Build startet in <i>SampleScene</i></td></tr>
-  <tr><td class="k">Getestete Personen</td><td>12 begonnene Fragebögen, davon 10 vollständig</td><td>8 begonnene Fragebögen, alle 8 vollständig</td></tr>
+  <tr><td class="k">Getestete Personen</td><td>12 begonnene Fragebögen, davon 10 vollständig</td><td>12 Playtests, davon 8 vollständige Fragebögen</td></tr>
   <tr><td class="k">Design</td><td>Eine Bedingung, kein Vergleich</td><td>Vergleich zweier Gruppen (Build A aus T1 gegen Build B)</td></tr>
 </table>
 
@@ -144,9 +144,10 @@ beiden Tests stattfanden.</p>
 
 <h3>Ausgangspunkt aus T1</h3>
 <p>In T1 lag Ease of Control im positiven Bereich (M = 1,30, Median 2,17). Am schwächsten nach Challenge war
-Progress Feedback (M = −0,47, Median −0,33): Die Spielenden erkannten kaum, wie weit sie gekommen waren. Diese
-Befunde und die Analysen aus EE4 (Interface), EE5 (Entscheidungen) und EE6 (Feedback-Systeme) haben die Änderungen
-an Build B bestimmt.</p>
+Progress Feedback (M = −0,47, Median −0,33): Die Spielenden erkannten kaum, wie weit sie gekommen waren. Schon die
+Beobachtung in EE1 hatte gezeigt, dass das Heilen per Taste E nie genutzt wurde (F2) und Treffer kaum Rückmeldung
+gaben. Diese Befunde und die Analysen aus EE4 (Interface), EE5 (Entscheidungen) und EE6 (Feedback-Systeme) haben
+die Änderungen an Build B bestimmt.</p>
 
 <h3>Was sich von Build A zu Build B geändert hat</h3>
 <table>
@@ -158,14 +159,21 @@ an Build B bestimmt.</p>
   <tr><td>Optik und Inhalt</td><td>Neuer Gegnertyp Big Demon, leuchtende Lava, dynamisches Licht, Gegneranimationen</td></tr>
 </table>
 
-<h3>Forschungsfrage und Hypothese</h3>
-<p>Bewerten Spielende das Fortschrittsfeedback in Build B höher als in Build A?</p>
-<p class="hyp"><b>H₁</b> Der mittlere Wert der PXI-Subskala Progress Feedback ist in Build B höher als in Build A.<br>
-<b>H₀</b> Der mittlere Wert in Build B ist gleich oder niedriger als in Build A.</p>
-<p>Die übrigen Subskalen werden ohne eigene Hypothese beschreibend verglichen. Erwartet wurden kleinere Anstiege
-bei Ease of Control und Clarity of Goals, weil Trefferfeedback, Pop-ups und Endbildschirme auch diese Bereiche
-betreffen. Für Challenge ließ sich keine Richtung vorhersagen, weil stärkere Gegner und Shop-Items in
-entgegengesetzte Richtungen wirken.</p>
+<h3>Forschungsfrage und Hypothesen</h3>
+<p>Verbessern die Änderungen aus EE4 bis EE6 die Usability und das Spielerleben von Build B gegenüber Build A?
+Jede Hypothese verbindet eine konkrete Änderung mit der PXI-Subskala, die ihre Wirkung misst. Zwei Hypothesen
+betreffen die Usability (funktionale Ebene des PXI), eine das Spielerleben (psychosoziale Ebene).</p>
+<table>
+  <tr><th style="width:8%"></th><th style="width:13%">Ebene</th><th style="width:22%">Änderung → Messgröße</th><th>Anlass</th></tr>
+  <tr><td><b>H1</b></td><td>Usability</td><td>Heilraum → Ease of Control</td><td>In EE1 wurde das Heilen per Taste E nie genutzt (F2). Build B ersetzt es durch einen Heilraum mit Herz zwischen den Wellen.</td></tr>
+  <tr><td><b>H2</b></td><td>Usability</td><td>Feedback → Progress Feedback</td><td>EE4 zeigte fehlende Rückmeldung zu Treffern und Fortschritt (Gulf of Evaluation), in T1 lag Progress Feedback bei M = −0,47. Neu in Build B: Completion Message, Score Screen, Trefferfeedback, Schadens-Vignette.</td></tr>
+  <tr><td><b>H3</b></td><td>UX</td><td>Trefferfeedback → Mastery</td><td>In EE1 blieben Treffer ohne Rückmeldung. Nach der Self-Determination Theory (EE6) stärkt informierendes Feedback das Kompetenzerleben (Competence). Die PXI-Subskala Mastery misst dieses Erleben.</td></tr>
+</table>
+<p>Alle drei Hypothesen sind gerichtet:</p>
+<p class="hyp"><b>H₁</b> Der Wert der jeweiligen Subskala ist in Build B höher als in Build A.<br>
+<b>H₀</b> Der Wert in Build B ist gleich oder niedriger als in Build A.</p>
+<p>Die übrigen sieben Subskalen und Enjoyment werden explorativ verglichen, ohne eigene Hypothese und ohne Test.
+Unterschiede dort gelten als Hinweise, nicht als Belege.</p>
 
 <h3>Design und Stichprobe</h3>
 <p>Verglichen werden zwei Gruppen: die zehn vollständigen Fälle aus T1 (Build A) und die acht Fälle aus T2
@@ -175,28 +183,44 @@ Personen an, Impfany zum ersten Mal zu spielen, fünf hatten es schon einmal ges
 teilgenommen haben, lässt sich wegen der anonymen Erhebung nicht feststellen.</p>
 
 <h3>Auswertung</h3>
-<p>Die Auswertung bleibt wie in T1 deskriptiv: Stichprobengröße, Mittelwert, Median und Streuung je Subskala sowie
-Boxplots von Build A und Build B nebeneinander. Für die Hypothese wird die Differenz der Mittelwerte von Progress
-Feedback betrachtet.</p>
+<p><b>Deskriptiv:</b> Wie in T1 werden je Subskala Stichprobengröße, Mittelwert, Median und Streuung für Build A
+und Build B berichtet (<i>EE26_group6_data.xlsx</i>, Blatt „Kennwerte“), dazu Boxplots beider Builds nebeneinander.</p>
+<p><b>Hypothesentest:</b> H1 bis H3 werden jeweils mit einem einseitigen Mann-Whitney-U-Test geprüft, Build A
+(n = 10) gegen Build B (n = 8), Signifikanzniveau α = 0,05. Der Test passt zu den Daten: Die Gruppen sind klein und
+bestehen aus verschiedenen Personen, und die PXI-Antworten sind Likert-Werte. Er vergleicht Ränge statt Mittelwerte
+und setzt keine Normalverteilung voraus. U zählt, in wie vielen der 80 Paare aus einer Person aus B und einer aus A
+die Person aus B höher liegt; Gleichstände zählen halb. Der p-Wert wird exakt berechnet, über alle
+43.758 Möglichkeiten, die 18 Werte auf zwei Gruppen mit 10 und 8 Personen zu verteilen. Liegt p unter 0,05, wird
+H₀ verworfen.</p>
 <p><b>Geänderte Auswertungsregel:</b> Ursprünglich sollten Personen mit Vorerfahrung ausgeschlossen werden. Diese
 Regel wurde am 30. November 2026 geändert, nach der Erhebung, aber vor der Auswertung der PXI-Werte. Mit nur drei
-Erstspielenden wäre der Vergleich kaum aussagekräftig gewesen. Ausgewertet werden deshalb alle acht Fälle,
-zusätzlich beschreibend getrennt nach Erstspielenden (n = 3) und Personen mit Vorerfahrung (n = 5).</p>
+Erstspielenden wäre der Vergleich kaum aussagekräftig gewesen. Ausgewertet werden deshalb alle acht Fälle. Die
+Vorerfahrung wird als Grenze der Studie berichtet.</p>
 
 <h3>Grenzen der Messung</h3>
 <ul>
-  <li><b>Kleine Stichproben:</b> Mit n = 10 und n = 8 sind nur beschreibende Aussagen möglich.</li>
+  <li><b>Kleine Stichproben:</b> Mit n = 10 und n = 8 erkennt der Test nur deutliche Unterschiede. Ein signifikantes Ergebnis ist ein deutlicher Hinweis, kein Beweis. Ein nicht signifikantes Ergebnis heißt nicht, dass es keinen Unterschied gibt.</li>
+  <li><b>Drei Tests:</b> Jeder Test hat eine Irrtumswahrscheinlichkeit von 5 %. Mit drei Tests steigt die Chance, dass einer zufällig signifikant wird. Deshalb werden die übrigen Skalen nicht getestet.</li>
   <li><b>Vorerfahrung:</b> Übung kann die Werte in Build B erhöhen, vor allem bei Ease of Control und Mastery, unabhängig von den Änderungen am Spiel.</li>
   <li><b>Viele Änderungen gleichzeitig:</b> Ein Unterschied lässt sich nur der Summe der Änderungen zuschreiben, keinem einzelnen Feature.</li>
   <li><b>Unterschiedlich viel gesehen:</b> Build B ist umfangreicher. In zehn Minuten erreichen die Testpersonen unterschiedlich viele Levels und sehen Shop und Heilraum unterschiedlich oft.</li>
   <li><b>Verschiedene Gruppen:</b> Altersgruppe und Spielerfahrung können sich zwischen T1 und T2 unterscheiden und werden deshalb mit berichtet.</li>
+  <li><b>Nur Fragebogen:</b> Spieldaten wie Treffer, erreichte Welle oder Nutzung des Heilraums wurden nicht aufgezeichnet.</li>
 </ul>
 
 <h3>Durchführung</h3>
 <p>Der Fragebogen für T2 wurde am 27. November 2026 angelegt, die Daten wurden am 30. November 2026 exportiert.
-Acht Personen haben Build B gespielt und den Fragebogen vollständig ausgefüllt. Jedes Teammitglied hat
-zwei Personen getestet: Hugo 2, Jannis 2, Maxim 2 und Merlin 2. Bei den beiden Tests von Maxim war Merlin
-ebenfalls dabei. Auch hier lässt sich wegen der anonymen Befragung kein Fragebogen einer Testleitung zuordnen.</p>
+Insgesamt haben zwölf Personen Build B gespielt. Acht davon haben den Fragebogen vollständig ausgefüllt und gehen
+in die Auswertung ein. Vier haben ihn nicht abgeschlossen. Von ihnen liegen in SoSci keine Datensätze vor.</p>
+<table style="width:70%">
+  <tr><th>Teammitglied</th><th class="n">Getestete Personen</th><th>Vorgabe (≥ 2)</th></tr>
+  <tr><td>Hugo</td><td class="n">2</td><td>erfüllt</td></tr>
+  <tr><td>Jannis</td><td class="n">2</td><td>erfüllt</td></tr>
+  <tr><td>Maxim</td><td class="n">2</td><td>erfüllt, beide gemeinsam mit Merlin</td></tr>
+  <tr><td>Merlin</td><td class="n">8</td><td>erfüllt, davon 2 gemeinsam mit Maxim</td></tr>
+  <tr><td><b>Summe</b></td><td class="n"><b>12</b></td><td>gemeinsame Tests einmal gezählt</td></tr>
+</table>
+<p>Auch hier lässt sich wegen der anonymen Befragung kein Fragebogen einer Testleitung zuordnen.</p>
 
 <h2>5. Datenschutz und Data Agreement</h2>
 <p>Im Fragebogen werden keine Namen, Kontaktangaben oder persönlichen Teilnahmecodes erfasst. Die unterzeichneten
@@ -211,13 +235,13 @@ Aufgaben aus Experience Engineering wurden nach Aufwand und Bedarf verteilt und 
 abgestimmt. Jede Person trägt rund 25 % der Gesamtarbeit.</p>
 <table>
   <tr><th style="width:11%">Person</th><th style="width:27%">Bereich im Spiel</th><th style="width:38%">Experience Engineering</th><th style="width:24%">Playtests (T1 / T2)</th></tr>
-  <tr><td><b>Hugo</b></td><td>Spielfigur und Steuerung, Animationen und Sprites, Kamera, Import-Skripte</td><td>EE2 Planung der Studie T1, EE6 Feedback-Systeme. Umsetzung: Pop-up-Panels und Zähler, Arena-Begrenzung, Heilherz</td><td>2 / 2</td></tr>
-  <tr><td><b>Maxim</b></td><td>Gegner und Spawner, Drops und Wellen, Münzbestand der Spielfigur</td><td>EE5 Decision Walkthrough. Umsetzung: Shop mit Preisschildern und Kauf per E</td><td>2 / 2</td></tr>
-  <tr><td><b>Jannis</b></td><td>Waffen-Prefab, Schnittstellen für Schaden, Wirkungsbereich der Angriffe</td><td>EE1 Beobachtung und offene Fragen, EE3 Auswertung T1, EE7 Auswertung T2, Vorlage und Aufbau der Präsentation. Kontaktperson für das SoSci-Projekt und das Data Agreement</td><td>2 / 2</td></tr>
-  <tr><td><b>Merlin</b></td><td>Benutzeroberfläche und HUD, Spielzustände, Wiederholung der Wellen und Events</td><td>EE4 Interface-Analyse. Fragebogen für T2 angelegt, Playtests organisiert</td><td>6 / 2, dazu bei Maxims zwei T2-Tests dabei</td></tr>
+  <tr><td><b>Hugo</b></td><td>Spielfigur und Steuerung, Animationen und Sprites, Kamera, Import-Skripte</td><td>EE2 Planung der Studie T1 (gemeinsam mit Jannis), EE6 Feedback-Systeme. Umsetzung: Pop-up-Panels und Zähler, Arena-Begrenzung, Heilherz</td><td>2 / 2</td></tr>
+  <tr><td><b>Maxim</b></td><td>Gegner und Spawner, Drops und Wellen, Münzbestand der Spielfigur</td><td>EE5 Decision Walkthrough. Umsetzung: Shop mit Preisschildern und Kauf per E</td><td>2 / 2, beide gemeinsam mit Merlin</td></tr>
+  <tr><td><b>Jannis</b></td><td>Waffen-Prefab, Schnittstellen für Schaden, Wirkungsbereich der Angriffe</td><td>EE1 Beobachtung, offene Fragen und Hypothesen. EE2 Studiendesign T1, Einwilligung und SoSci-Fragebogen (gemeinsam mit Hugo). EE3 Auswertung T1. EE7 Hypothesen H1–H3, SoSci-Fragebogen T2 (gemeinsam mit Merlin) und Auswertung T2, Datendatei T1 + T2. Designsystem und Aufbau der Präsentation. Aufgabenverteilung mit Checklisten EE1–EE7. Kontaktperson für das SoSci-Projekt und das Data Agreement. Umsetzung: Trefferfeedback (Knockback, Stun, weißes Aufblitzen)</td><td>2 / 2</td></tr>
+  <tr><td><b>Merlin</b></td><td>Benutzeroberfläche und HUD, Spielzustände, Wiederholung der Wellen und Events</td><td>EE4 Interface-Analyse. Fragebogen für T2 angelegt (gemeinsam mit Jannis), Playtests organisiert</td><td>6 / 8, davon 2 gemeinsam mit Maxim</td></tr>
 </table>
-<p>Die Folien der Präsentation hat jede Person zu ihren eigenen Aufgaben erstellt. Insgesamt wurden in T1 zwölf
-und in T2 acht Personen getestet.</p>
+<p>Die Folien der Präsentation hat jede Person zu ihren eigenen Aufgaben erstellt. Insgesamt wurden in T1 und in
+T2 je zwölf Personen getestet. Ausgewertet wurden 10 (T1) und 8 (T2) vollständige Fragebögen.</p>
 </div>
 
 <div class="pagebreak">
