@@ -22,6 +22,7 @@ Quelle: `EE1_Beobachtung-Offene-Fragen/EE_WS26_01_IntroGameUserResearch.pdf`
 ### Die Methoden im Überblick
 
 **1. Psychophysiologische Messungen** – Körpersignale messen
+
 | Signal | Gerät | Sagt etwas über |
 |---|---|---|
 | Herzaktivität | EKG, Pulsoximeter | Erregung (Arousal), Aufmerksamkeit, Stress |
